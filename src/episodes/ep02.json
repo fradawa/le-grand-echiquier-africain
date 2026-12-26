@@ -1,0 +1,902 @@
+{
+  "episodeId": "Ep02",
+  "outputFilename": "rendus_finaux/02_Niger_Peut_Il_Vendre_Son_Uranium.mp4",
+  "chapters": [
+    {
+      "id": "Ep02Ch1",
+      "number": "01",
+      "title": "L'OUVERTURE",
+      "isHookStart": true,
+      "audioFile": "assets/ep02/audio/ch1.wav",
+      "audioDelayFrames": 12,
+      "durationInFrames": 1160,
+      "mood": "tension",
+      "progressRange": [0, 10],
+      "scenes": [
+        {
+          "type": "hook-title",
+          "durationInFrames": 165,
+          "src": "assets/ep02/photos/arlit_satellite.jpg",
+          "credit": "Coordenação-Geral de Observação da Terra/INPE / Wikimedia (CC BY-SA 2.0)",
+          "location": "ARLIT, NIGER (IMAGE SATELLITE)",
+          "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • ÉPISODE 02",
+          "titleMain": "LE NIGER PEUT-IL VENDRE",
+          "titleGold": "SON URANIUM ?"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 220,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 22,
+          "shakeOnFrame": 22,
+          "src": "assets/ep02/photos/yellowcake_barrels.jpg",
+          "credit": "IAEA Imagebank / Wikimedia (CC BY-SA 2.0)",
+          "location": "CONCENTRÉ D'URANIUM • YELLOW CAKE",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "13 FÉVRIER 2026 • OFFRE DE NIAMEY",
+            "bigText": "95 / 156 T",
+            "subText": "QUANTITÉ CONTESTÉE PAR ORANO",
+            "accent": "gold",
+            "position": "left",
+            "delay": 18
+          }
+        },
+        {
+          "type": "split",
+          "durationInFrames": 310,
+          "wipe": "up",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep02/photos/niamey_city.jpg",
+            "location": "NIAMEY • NIGER",
+            "credit": "Roland Huziaker / Wikimedia (CC BY-SA 2.0)"
+          },
+          "right": {
+            "src": "assets/ep02/photos/paris_defense.jpg",
+            "location": "LA DÉFENSE • PARIS, FRANCE",
+            "credit": "Astra Morpheus / Wikimedia (CC BY-SA 3.0)"
+          },
+          "centerEyebrow": "BRAS DE FER SUR LES STOCKS",
+          "centerTitle": "NIAMEY vs ORANO"
+        },
+        {
+          "type": "world-map",
+          "durationInFrames": 255,
+          "wipe": "right",
+          "whoosh": true,
+          "highlightGold": ["562"],
+          "highlightBlue": ["250", "276", "056", "724", "752", "246", "203", "703", "348", "100", "642"],
+          "arcs": [
+            { "from": [2.12, 13.51], "to": [2.35, 48.85], "color": "gold", "curve": -55 }
+          ],
+          "markers": [
+            { "coords": [2.12, 13.51], "label": "NIGER", "color": "gold" },
+            { "coords": [2.35, 48.85], "label": "UNION EUROPÉENNE", "color": "blue" }
+          ],
+          "callout": {
+            "eyebrow": "LIVRAISONS À L'UE (AVANT 2023)",
+            "bigText": "~25,4 %",
+            "subText": "ORIGINE NIGER",
+            "accent": "gold",
+            "position": "left",
+            "delay": 16
+          },
+          "source": "Washington Times (31/08/2026) ; Euratom"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 210,
+          "wipe": "left",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep02/photos/nuclear_france.jpg",
+          "credit": "Stefan Kühn / Wikimedia (CC BY-SA 3.0)",
+          "location": "CENTRALES NUCLÉAIRES • EUROPE",
+          "mode": "punch-out",
+          "darken": 0.42,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "LA QUESTION DE L'ÉPISODE",
+            "bigText": "PEUT-IL VENDRE ?",
+            "subText": "REPRENDRE LA MINE NE SUFFIT PAS",
+            "accent": "red",
+            "position": "center",
+            "delay": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep02Ch2",
+      "number": "02",
+      "title": "LE TRÉSOR",
+      "isHookStart": false,
+      "audioFile": "assets/ep02/audio/ch2.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1492,
+      "mood": "tension",
+      "progressRange": [10, 23],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 170,
+          "src": "assets/ep02/photos/uranium_barrels.jpg",
+          "credit": "IAEA Imagebank / Wikimedia (CC BY-SA 2.0)",
+          "location": "CONCENTRÉ D'URANIUM • YELLOW CAKE",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "POUDRE JAUNE",
+            "bigText": "YELLOW CAKE",
+            "subText": "CONCENTRÉ D'URANIUM",
+            "accent": "gold",
+            "position": "left",
+            "delay": 15
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 255,
+          "wipe": "left",
+          "whoosh": true,
+          "eyebrow": "CYCLE DU COMBUSTIBLE",
+          "title": "DU MINERAI À LA CENTRALE",
+          "cards": [
+            {
+              "badge": "01",
+              "title": "YELLOW CAKE",
+              "subtitle": "Concentré extrait au Niger",
+              "accent": "gold",
+              "delay": 10
+            },
+            {
+              "badge": "02",
+              "title": "CONVERSION",
+              "subtitle": "Transformation chimique",
+              "accent": "gold",
+              "delay": 65
+            },
+            {
+              "badge": "03",
+              "title": "ENRICHISSEMENT",
+              "subtitle": "Combustible de centrale",
+              "accent": "red",
+              "delay": 125
+            }
+          ],
+          "source": "Filière nucléaire internationale"
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 195,
+          "wipe": "right",
+          "whoosh": true,
+          "variant": "niger",
+          "startScale": 0.92,
+          "endScale": 1.55,
+          "startPanX": 40,
+          "endPanX": 160,
+          "startPanY": 40,
+          "endPanY": 110,
+          "callout": {
+            "eyebrow": "RÉSERVES MONDIALES",
+            "bigText": "~6 %",
+            "subText": "ARLIT • EXPLOITÉ DEPUIS 1971",
+            "accent": "gold",
+            "position": "left",
+            "delay": 18
+          },
+          "source": "Washington Times (2026) ; camer.be (28/09/2026)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 265,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep02/photos/somair_niamey.jpg",
+          "credit": "Roland Huziaker / Wikimedia (CC BY-SA 2.0)",
+          "location": "SOMAÏR • NIAMEY, NIGER",
+          "mode": "pan-fast-right",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "ACTIONNAIRE PRINCIPAL",
+            "bigText": "ORANO >90%",
+            "subText": "DÉTENU PAR L'ÉTAT FRANÇAIS",
+            "accent": "gold",
+            "position": "right",
+            "delay": 90
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 330,
+          "wipe": "up",
+          "whoosh": true,
+          "stampSfxFrame": 205,
+          "src": "assets/ep02/photos/uranium_open_pit.jpg",
+          "credit": "Geomartin / Wikimedia (CC BY-SA 3.0)",
+          "location": "MINE D'URANIUM À CIEL OUVERT",
+          "mode": "crop-detail",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "GISEMENT D'IMOURAREN",
+            "bigText": "200 000 T",
+            "subText": "REPRIS À ORANO EN 2024",
+            "accent": "red",
+            "position": "left",
+            "delay": 70
+          }
+        },
+        {
+          "type": "split",
+          "durationInFrames": 202,
+          "wipe": "right",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep02/photos/arlit_satellite.jpg",
+            "location": "ARLIT • NIGER",
+            "credit": "Coordenação-Geral de Observação da Terra/INPE / Wikimedia (CC BY-SA 2.0)"
+          },
+          "right": {
+            "src": "assets/ep02/photos/nuclear_france.jpg",
+            "location": "PARC NUCLÉAIRE • FRANCE",
+            "credit": "Stefan Kühn / Wikimedia (CC BY-SA 3.0)"
+          },
+          "centerEyebrow": "UN DEMI-SIÈCLE D'EXPLOITATION",
+          "centerTitle": "L'ENJEU DU PARTAGE"
+        }
+      ]
+    },
+    {
+      "id": "Ep02Ch3",
+      "number": "03",
+      "title": "LE DÉCLENCHEUR",
+      "isHookStart": false,
+      "audioFile": "assets/ep02/audio/ch3.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1635,
+      "mood": "tension",
+      "progressRange": [23, 37],
+      "scenes": [
+        {
+          "type": "world-map",
+          "durationInFrames": 300,
+          "highlightGold": ["562"],
+          "highlightRed": ["643"],
+          "highlightBlue": ["250"],
+          "arcs": [
+            { "from": [2.12, 13.51], "to": [37.61, 55.75], "color": "red", "curve": -95 }
+          ],
+          "markers": [
+            { "coords": [2.12, 13.51], "label": "NIAMEY", "color": "gold" },
+            { "coords": [2.35, 48.85], "label": "PARIS", "color": "blue" },
+            { "coords": [37.61, 55.75], "label": "MOSCOU", "color": "red" }
+          ],
+          "callout": {
+            "eyebrow": "JUILLET 2023",
+            "bigText": "RUPTURE",
+            "subText": "CAP VERS DE NOUVEAUX PARTENAIRES",
+            "accent": "red",
+            "position": "left",
+            "delay": 20
+          },
+          "source": "Al Jazeera (20/06/2025)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 465,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 180,
+          "src": "assets/ep02/photos/yellowcake_barrels.jpg",
+          "credit": "IAEA Imagebank / Wikimedia (CC BY-SA 2.0)",
+          "location": "PRODUCTION SOMAÏR BLOQUÉE",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "ESTIMATION D'ORANO",
+            "bigText": "~300 M€",
+            "subText": "URANIUM BLOQUÉ SUR PLACE",
+            "accent": "red",
+            "position": "right",
+            "delay": 145
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 300,
+          "wipe": "right",
+          "whoosh": true,
+          "withAfricaMap": true,
+          "mapVariant": "niger",
+          "subtitle": "SELON LE GOUVERNEMENT NIGÉRIEN (1971–2025)",
+          "title": "SOMAÏR NATIONALISÉE",
+          "items": [
+            { "label": "PART ATTRIBUÉE À ORANO", "value": 86, "color": "red" },
+            { "label": "PART RESTANTE", "value": 14, "color": "gold" }
+          ],
+          "source": "Al Jazeera (20/06/2025) • Accusations rejetées par Orano"
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 320,
+          "wipe": "up",
+          "whoosh": true,
+          "eyebrow": "CHRONOLOGIE DE LA CRISE",
+          "title": "DE LA RUPTURE À LA NATIONALISATION",
+          "steps": [
+            { "date": "JUI. 2023", "title": "COUP D'ÉTAT", "delay": 10, "accent": "red" },
+            { "date": "DÉC. 2024", "title": "MINES REPRISES", "delay": 65, "accent": "gold" },
+            { "date": "19 JUIN 2025", "title": "NATIONALISATION", "delay": 120, "accent": "red" },
+            { "date": "2025", "title": "ARBITRAGE INT.", "delay": 185, "accent": "gold" }
+          ],
+          "source": "Nuclear Engineering Int. ; Empire Magazine Africa"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 175,
+          "wipe": "left",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep02/photos/arlit_desert.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "ARLIT, NORD DU NIGER",
+          "mode": "punch-out",
+          "darken": 0.42,
+          "callout": {
+            "eyebrow": "LE PLUS DUR COMMENCE",
+            "bigText": "MINE ≠ VENTE",
+            "subText": "POSSÉDER NE SUFFIT PAS",
+            "accent": "gold",
+            "position": "center",
+            "delay": 15
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep02Ch4",
+      "number": "04",
+      "title": "L'ÉCHIQUIER",
+      "isHookStart": false,
+      "audioFile": "assets/ep02/audio/ch4.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2107,
+      "mood": "tension",
+      "progressRange": [37, 55],
+      "scenes": [
+        {
+          "type": "africa-map",
+          "durationInFrames": 160,
+          "variant": "niger",
+          "startScale": 0.9,
+          "endScale": 1.45,
+          "startPanX": 40,
+          "endPanX": 140,
+          "startPanY": 40,
+          "endPanY": 110,
+          "callout": {
+            "eyebrow": "AU CENTRE DU PLATEAU",
+            "bigText": "LE NIGER",
+            "subText": "VENDRE AU PRIX CHOISI",
+            "accent": "gold",
+            "position": "left",
+            "delay": 15
+          },
+          "source": "Le Monde / SenePlus (10/01/2026)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 280,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep02/photos/niamey_airport.jpg",
+          "credit": "Barke11 / Wikimedia (CC BY-SA 4.0)",
+          "location": "NIAMEY • DÉCEMBRE 2025",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "ARRIVÉ À NIAMEY (3 DÉC. 2025)",
+            "bigText": "~1 000 T",
+            "subText": "STOCK IMMOBILE DEPUIS",
+            "accent": "red",
+            "position": "left",
+            "delay": 70
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 405,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 170,
+          "shakeOnFrame": 170,
+          "src": "assets/ep02/photos/peace_palace.jpg",
+          "credit": "Lybil BER / Wikimedia (CC BY-SA 4.0)",
+          "location": "JUSTICE INTERNATIONALE • CIRDI",
+          "mode": "punch-in",
+          "darken": 0.4,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "CIRDI • 23 SEPTEMBRE 2025",
+            "bigText": "VENTE INTERDITE",
+            "subText": "INJONCTION DE LA BANQUE MONDIALE",
+            "accent": "red",
+            "position": "center",
+            "delay": 140
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 275,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep02/photos/paris_justice.jpg",
+          "credit": "Benh LIEU SONG / Wikimedia (CC BY-SA 3.0)",
+          "location": "PALAIS DE JUSTICE • PARIS",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "19 DÉCEMBRE 2025",
+            "bigText": "ENQUÊTE PÉNALE",
+            "subText": "POURSUITES ANNONCÉES PAR ORANO",
+            "accent": "red",
+            "position": "left",
+            "delay": 35
+          }
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 300,
+          "wipe": "up",
+          "whoosh": true,
+          "variant": "niger-corridor",
+          "startScale": 1.0,
+          "endScale": 1.72,
+          "startPanX": 50,
+          "endPanX": 165,
+          "startPanY": 30,
+          "endPanY": 70,
+          "callout": {
+            "eyebrow": "BÉNIN FERMÉ • CORRIDOR OUEST",
+            "bigText": "+1 500 KM",
+            "subText": "3 PAYS • ZONES MENACÉES",
+            "accent": "red",
+            "position": "left",
+            "delay": 65
+          },
+          "source": "Tunisia Times ; camer.be (2026)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 170,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep02/photos/lome_port.jpg",
+          "credit": "Baname LARE / Wikimedia (CC BY-SA 4.0)",
+          "location": "PORT AUTONOME DE LOMÉ, TOGO",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "SEUL ACCÈS MARITIME",
+            "bigText": "PORT DE LOMÉ",
+            "subText": "VIA LE BURKINA FASO",
+            "accent": "gold",
+            "position": "right",
+            "delay": 15
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 260,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep02/photos/kremlin_moscow.jpg",
+          "credit": "Pavel Kazachkov / Wikimedia (CC BY 2.0)",
+          "location": "MOSCOU • RUSSIE",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "PISTE ROSATOM",
+            "bigText": "MOSCOU ?",
+            "subText": "URANIUM MOINS CHER AILLEURS",
+            "accent": "red",
+            "position": "left",
+            "delay": 45
+          }
+        },
+        {
+          "type": "world-map",
+          "durationInFrames": 182,
+          "wipe": "left",
+          "whoosh": true,
+          "highlightGold": ["562"],
+          "highlightRed": ["643", "364"],
+          "highlightBlue": ["398"],
+          "arcs": [
+            { "from": [2.12, 13.51], "to": [37.61, 55.75], "color": "red", "curve": -95 },
+            { "from": [2.12, 13.51], "to": [51.39, 35.69], "color": "red", "curve": -70 }
+          ],
+          "markers": [
+            { "coords": [2.12, 13.51], "label": "NIAMEY", "color": "gold" },
+            { "coords": [37.61, 55.75], "label": "MOSCOU", "color": "red" },
+            { "coords": [51.39, 35.69], "label": "TÉHÉRAN", "color": "red" },
+            { "coords": [71.45, 51.17], "label": "KAZAKHSTAN", "color": "blue" }
+          ],
+          "callout": {
+            "eyebrow": "RUSSIE • IRAN",
+            "bigText": "0 VENTE",
+            "subText": "AUCUNE TRANSACTION CONFIRMÉE",
+            "accent": "red",
+            "position": "left",
+            "delay": 15
+          },
+          "source": "Le Monde ; Modern Ghana ; allAfrica (28/09/2026)"
+        }
+      ]
+    },
+    {
+      "id": "Ep02Ch5",
+      "number": "05",
+      "title": "LE COÛT HUMAIN",
+      "isHookStart": false,
+      "audioFile": "assets/ep02/audio/ch5.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1983,
+      "mood": "human",
+      "progressRange": [55, 72],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 335,
+          "src": "assets/ep02/photos/arlit_street.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "ARLIT, NORD DU NIGER",
+          "mode": "pan-fast-right",
+          "darken": 0.3,
+          "tint": "warm",
+          "callout": {
+            "eyebrow": "VILLE MINIÈRE",
+            "bigText": "ARLIT",
+            "subText": "DES DIZAINES DE MILLIERS D'HABITANTS",
+            "accent": "gold",
+            "position": "left",
+            "delay": 80
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 575,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep02/photos/arlit_satellite.jpg",
+          "credit": "Coordenação-Geral de Observação da Terra/INPE / Wikimedia (CC BY-SA 2.0)",
+          "location": "COMINAK (FERMÉE EN MARS 2021)",
+          "mode": "crop-detail",
+          "darken": 0.38,
+          "tint": "warm",
+          "callout": {
+            "eyebrow": "ESTIMATION CRIIRAD",
+            "bigText": "~20 MT",
+            "subText": "RÉSIDUS RADIOACTIFS SUR SITE",
+            "accent": "red",
+            "position": "left",
+            "delay": 145
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 410,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 120,
+          "src": "assets/ep02/photos/niger_well.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "PUITS AU NIGER (ILLUSTRATION)",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "tint": "warm",
+          "callout": {
+            "eyebrow": "CAS DOCUMENTÉ • NORD D'ARLIT",
+            "bigText": "16× OMS",
+            "subText": "URANIUM MESURÉ DANS UN PUITS",
+            "accent": "red",
+            "position": "right",
+            "delay": 105
+          }
+        },
+        {
+          "type": "macro-gauges",
+          "durationInFrames": 390,
+          "wipe": "up",
+          "whoosh": true,
+          "warningBanner": "PARADOXE ÉNERGÉTIQUE DU NIGER",
+          "title": "À QUOI SERVIRAIT CET ARGENT ?",
+          "gauges": [
+            { "value": 13, "label": "ACCÈS ÉLECTRICITÉ (AFD)", "accent": "red" },
+            { "value": 75, "label": "IMPORTÉ DU NIGERIA (2020)", "accent": "gold" }
+          ],
+          "source": "AFD ; Connaissance des énergies (2021)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 198,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep02/photos/power_grid.jpg",
+          "credit": "Matt Brown / Wikimedia (CC BY 4.0)",
+          "location": "INFRASTRUCTURE ÉLECTRIQUE",
+          "mode": "punch-out",
+          "darken": 0.4,
+          "tint": "warm",
+          "callout": {
+            "eyebrow": "ENJEU DE DÉVELOPPEMENT",
+            "bigText": "LES HABITANTS",
+            "subText": "AU CŒUR DE LA QUESTION",
+            "accent": "gold",
+            "position": "center",
+            "delay": 18
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep02Ch6",
+      "number": "06",
+      "title": "LE RETOURNEMENT",
+      "isHookStart": false,
+      "audioFile": "assets/ep02/audio/ch6.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2118,
+      "mood": "tension",
+      "progressRange": [72, 87],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 380,
+          "stampSfxFrame": 295,
+          "shakeOnFrame": 295,
+          "src": "assets/ep02/photos/niamey_airport.jpg",
+          "credit": "Barke11 / Wikimedia (CC BY-SA 4.0)",
+          "location": "AÉROPORT DE NIAMEY • JANVIER 2026",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "FIN JANVIER 2026",
+            "bigText": "ATTAQUE ARMÉE",
+            "subText": "AUX ABORDS DU SITE DE 1 000 T",
+            "accent": "red",
+            "position": "left",
+            "delay": 265
+          }
+        },
+        {
+          "type": "world-map",
+          "durationInFrames": 380,
+          "wipe": "left",
+          "whoosh": true,
+          "highlightGold": ["562"],
+          "highlightBlue": ["642"],
+          "arcs": [
+            { "from": [2.12, 13.51], "to": [26.1, 44.43], "color": "blue", "curve": -75 }
+          ],
+          "markers": [
+            { "coords": [2.12, 13.51], "label": "NIAMEY", "color": "gold" },
+            { "coords": [26.1, 44.43], "label": "ROUMANIE", "color": "blue" }
+          ],
+          "callout": {
+            "eyebrow": "PISTE ROUMAINE (AOÛT 2026)",
+            "bigText": "1/3 DU STOCK",
+            "subText": "RIEN N'EST SIGNÉ • RISQUE JUDICIAIRE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 145
+          },
+          "source": "La Nouvelle Tribune (août 2026) ; Afrik.com"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 315,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 175,
+          "src": "assets/ep02/photos/uranium_barrels.jpg",
+          "credit": "IAEA Imagebank / Wikimedia (CC BY-SA 2.0)",
+          "location": "CONTRE-ATTAQUE JUDICIAIRE • FÉV. 2026",
+          "mode": "crop-detail",
+          "darken": 0.38,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "MINISTRE DE LA JUSTICE (4 FÉV. 2026)",
+            "bigText": "400 FÛTS",
+            "subText": "POURSUITES ANNONCÉES CONTRE ORANO",
+            "accent": "red",
+            "position": "left",
+            "delay": 150
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 325,
+          "wipe": "up",
+          "whoosh": true,
+          "eyebrow": "STRATÉGIE POLITIQUE",
+          "title": "RETOURNER L'ACCUSATION",
+          "cards": [
+            {
+              "badge": "01",
+              "title": "CONTRE-OFFENSIVE",
+              "subtitle": "L'accusé devient accusateur",
+              "accent": "red",
+              "delay": 15
+            },
+            {
+              "badge": "02",
+              "title": "LEVIER DE NÉGOCIATION",
+              "subtitle": "Peser face à Paris et Orano",
+              "accent": "gold",
+              "delay": 110
+            }
+          ],
+          "source": "La Nouvelle Tribune (04/02/2026)"
+        },
+        {
+          "type": "split",
+          "durationInFrames": 360,
+          "wipe": "left",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep02/photos/nuclear_france.jpg",
+            "location": "FRANCE • DÉPENDANCE EN BAISSE",
+            "credit": "Stefan Kühn / Wikimedia (CC BY-SA 3.0)"
+          },
+          "right": {
+            "src": "assets/ep02/photos/niamey_city.jpg",
+            "location": "NIGER • CHUTE DE PRODUCTION",
+            "credit": "Roland Huziaker / Wikimedia (CC BY-SA 2.0)"
+          },
+          "centerEyebrow": "RAPPORT DE FORCE DÉSÉQUILIBRÉ",
+          "centerTitle": "QUI A LE TEMPS ?"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 283,
+          "wipe": "right",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep02/photos/arlit_desert.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "ARLIT • NIGER",
+          "mode": "punch-out",
+          "darken": 0.42,
+          "callout": {
+            "eyebrow": "LE RETOURNEMENT",
+            "bigText": "MINE ≠ MARCHÉ",
+            "subText": "RÈGLES • ROUTES • ACHETEURS",
+            "accent": "gold",
+            "position": "center",
+            "delay": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep02Ch7",
+      "number": "07",
+      "title": "CONCLUSION",
+      "isHookStart": false,
+      "audioFile": "assets/ep02/audio/ch7.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1699,
+      "mood": "tension",
+      "progressRange": [87, 100],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 310,
+          "stampSfxFrame": 115,
+          "src": "assets/ep02/photos/yellowcake_barrels.jpg",
+          "credit": "IAEA Imagebank / Wikimedia (CC BY-SA 2.0)",
+          "location": "STOCK DE NIAMEY",
+          "mode": "punch-in",
+          "darken": 0.38,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "LE NIGER PEUT-IL VENDRE ?",
+            "bigText": "PAS ENCORE",
+            "subText": "MINE REPRISE • STOCK IMMOBILE",
+            "accent": "red",
+            "position": "center",
+            "delay": 100
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 395,
+          "wipe": "left",
+          "whoosh": true,
+          "eyebrow": "BILAN DE LA PARTIE",
+          "title": "TROIS FRONTS DÉCISIFS",
+          "cards": [
+            {
+              "badge": "✓",
+              "title": "POLITIQUE",
+              "subtitle": "Mine reprise, rupture avec Orano",
+              "accent": "gold",
+              "delay": 15
+            },
+            {
+              "badge": "✗",
+              "title": "JUDICIAIRE",
+              "subtitle": "CIRDI & risque pour l'acheteur",
+              "accent": "red",
+              "delay": 110
+            },
+            {
+              "badge": "✗",
+              "title": "CORRIDOR",
+              "subtitle": "Aucune route sûre vers la mer",
+              "accent": "red",
+              "delay": 200
+            }
+          ],
+          "source": "Synthèse de l'épisode — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 300,
+          "wipe": "right",
+          "whoosh": true,
+          "eyebrow": "LA PARTIE CONTINUE",
+          "title": "UN SEUL COUP PEUT TOUT CHANGER",
+          "steps": [
+            { "date": "ACCORD", "title": "AVEC ORANO", "delay": 20, "accent": "gold" },
+            { "date": "VERDICT", "title": "DU TRIBUNAL", "delay": 75, "accent": "gold" },
+            { "date": "ACHETEUR", "title": "AUDACIEUX", "delay": 130, "accent": "red" }
+          ],
+          "source": "Analyse — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 255,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep02/photos/lome_port.jpg",
+          "credit": "Baname LARE / Wikimedia (CC BY-SA 4.0)",
+          "location": "PORT DE LOMÉ • CORRIDOR MARITIME",
+          "mode": "punch-out",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "LA LEÇON",
+            "bigText": "3 CONDITIONS",
+            "subText": "ROUTES • CLIENTS • LÉGITIMITÉ",
+            "accent": "gold",
+            "position": "center",
+            "delay": 45
+          }
+        },
+        {
+          "type": "globe-outro",
+          "durationInFrames": 364,
+          "wipe": "right",
+          "whoosh": true,
+          "focusCountryId": "562",
+          "focusPoint": [7.38, 18.74],
+          "highlightRedIds": ["250", "643"],
+          "startLon": -2,
+          "endLon": -18,
+          "lat": -16,
+          "outroAtFrame": 120,
+          "channelName": "LE GRAND ÉCHIQUIER AFRICAIN",
+          "slogan": "Derrière les événements, les véritables enjeux",
+          "cta": "ABONNEZ-VOUS"
+        }
+      ]
+    }
+  ]
+}

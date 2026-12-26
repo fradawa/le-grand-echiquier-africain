@@ -1,0 +1,141 @@
+{
+  "episodeId": "DemoEchiquier",
+  "outputFilename": "rendus_finaux/DEMO_Extrait_Echiquier.mp4",
+  "chapters": [
+    {
+      "id": "DemoEchiquierCh1",
+      "number": "01",
+      "title": "L'OUVERTURE",
+      "isHookStart": true,
+      "chessMode": true,
+      "chessPiece": "knight",
+      "audioFile": "assets/ep02/audio/ch1.wav",
+      "audioDelayFrames": 12,
+      "durationInFrames": 1160,
+      "mood": "tension",
+      "progressRange": [0, 100],
+      "scenes": [
+        {
+          "type": "hook-title",
+          "durationInFrames": 165,
+          "src": "assets/ep02/photos/arlit_satellite.jpg",
+          "credit": "Coordenação-Geral de Observação da Terra/INPE / Wikimedia (CC BY-SA 2.0)",
+          "location": "ARLIT, NIGER (IMAGE SATELLITE)",
+          "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • COUP 01 • L'OUVERTURE",
+          "titleMain": "LE NIGER PEUT-IL VENDRE",
+          "titleGold": "SON URANIUM ?"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 220,
+          "wipe": "chess",
+          "whoosh": true,
+          "stampSfxFrame": 22,
+          "shakeOnFrame": 22,
+          "src": "assets/ep02/photos/yellowcake_barrels.jpg",
+          "credit": "IAEA Imagebank / Wikimedia (CC BY-SA 2.0)",
+          "location": "CONCENTRÉ D'URANIUM • YELLOW CAKE",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "13 FÉVRIER 2026 • OFFRE DE NIAMEY",
+            "bigText": "95 / 156 T",
+            "subText": "QUANTITÉ CONTESTÉE PAR ORANO",
+            "accent": "gold",
+            "position": "left",
+            "delay": 18
+          }
+        },
+        {
+          "type": "chess-board",
+          "durationInFrames": 310,
+          "wipe": "chess",
+          "whoosh": true,
+          "gridSize": 6,
+          "eyebrow": "BRAS DE FER SUR L'ÉCHIQUIER",
+          "title": "NIAMEY vs ORANO",
+          "subtitle": "Le Niger reprend le contrôle physique de Somaïr à Arlit et place ses pions sur le stock contesté.",
+          "notationBadge": "1. Ta4×",
+          "highlightedSquares": [
+            { "square": "B4", "color": "gold", "label": "ARLIT" },
+            { "square": "E5", "color": "red", "label": "PARIS" },
+            { "square": "C2", "color": "gold" }
+          ],
+          "pieces": [
+            { "id": "niamey_king", "piece": "king", "faction": "gold", "square": "C2", "label": "NIAMEY" },
+            { "id": "niger_rook", "piece": "rook", "faction": "gold", "square": "B2", "label": "SOMAÏR" },
+            { "id": "niger_knight", "piece": "knight", "faction": "gold", "square": "D2", "label": "STOCK" },
+            { "id": "orano_pawn", "piece": "pawn", "faction": "red", "square": "B4", "label": "ORANO ARLIT" },
+            { "id": "paris_queen", "piece": "queen", "faction": "red", "square": "E5", "label": "ORANO" },
+            { "id": "eu_bishop", "piece": "bishop", "faction": "blue", "square": "F5", "label": "MARCHÉ UE" }
+          ],
+          "moves": [
+            {
+              "pieceId": "niger_rook",
+              "to": "B4",
+              "startFrame": 35,
+              "durationFrames": 24,
+              "notation": "1. Tb4× (SAISIE)",
+              "capturePieceId": "orano_pawn"
+            },
+            {
+              "pieceId": "niger_knight",
+              "to": "C4",
+              "startFrame": 145,
+              "durationFrames": 26,
+              "notation": "2. Cc4+ (ÉCHEC)",
+              "checkSquare": "E5"
+            }
+          ],
+          "source": "Modélisation stratégique • RFI / Orano (2026)"
+        },
+        {
+          "type": "world-map",
+          "durationInFrames": 255,
+          "wipe": "right",
+          "whoosh": true,
+          "chessGrid": true,
+          "highlightGold": ["562"],
+          "highlightBlue": ["250", "276", "056", "724", "752", "246", "203", "703", "348", "100", "642"],
+          "arcs": [
+            { "from": [2.12, 13.51], "to": [2.35, 48.85], "color": "gold", "curve": -55 }
+          ],
+          "markers": [
+            { "coords": [2.12, 13.51], "label": "NIGER", "color": "gold", "piece": "knight" },
+            { "coords": [2.35, 48.85], "label": "UNION EUROPÉENNE", "color": "blue", "piece": "queen" }
+          ],
+          "callout": {
+            "eyebrow": "LIVRAISONS À L'UE (AVANT 2023)",
+            "bigText": "~25,4 %",
+            "subText": "ORIGINE NIGER",
+            "accent": "gold",
+            "position": "left",
+            "delay": 16
+          },
+          "source": "Washington Times (31/08/2026) ; Euratom"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 210,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep02/photos/nuclear_france.jpg",
+          "credit": "Stefan Kühn / Wikimedia (CC BY-SA 3.0)",
+          "location": "CENTRALES NUCLÉAIRES • EUROPE",
+          "mode": "punch-out",
+          "darken": 0.42,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "PARTIE EN COURS • LA QUESTION DE L'ÉPISODE",
+            "bigText": "PEUT-IL VENDRE ?",
+            "subText": "REPRENDRE LA MINE NE SUFFIT PAS",
+            "accent": "red",
+            "position": "center",
+            "delay": 15
+          }
+        }
+      ]
+    }
+  ]
+}

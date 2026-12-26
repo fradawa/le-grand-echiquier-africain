@@ -1,0 +1,969 @@
+{
+  "episodeId": "Ep05",
+  "outputFilename": "rendus_finaux/05_TER_Dakar_Train_Kenya_Egypte_Qui_Controle_La_Caisse.mp4",
+  "chapters": [
+    {
+      "id": "Ep05Ch1",
+      "number": "01",
+      "title": "LA CAISSE",
+      "isHookStart": true,
+      "chessMode": true,
+      "chessPiece": "pawn",
+      "audioFile": "assets/ep05/audio/ch1.wav",
+      "audioDelayFrames": 12,
+      "durationInFrames": 1980,
+      "mood": "tension",
+      "progressRange": [0, 15],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 264,
+          "stampSfxFrame": 30,
+          "shakeOnFrame": 30,
+          "src": "assets/ep05/photos/kenya_sgr_real.jpg",
+          "credit": "TTC dude / Wikimedia (CC BY-SA 4.0)",
+          "location": "LIGNE SGR MOMBASA–NAIROBI • KENYA",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "KENYA • RECETTES BLOQUÉES",
+            "bigText": "LA CAISSE",
+            "subText": "LES IMPÔTS REMBOURSENT LA DETTE",
+            "accent": "red",
+            "position": "left",
+            "delay": 25
+          }
+        },
+        {
+          "type": "hook-title",
+          "durationInFrames": 156,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep05/photos/nairobi_sgr_terminus.jpg",
+          "credit": "Ravi Dwivedi / Wikimedia (CC BY-SA 4.0)",
+          "location": "NAIROBI TERMINUS • SGR KENYA",
+          "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • ÉPISODE 05",
+          "titleMain": "TER, KENYA, ÉGYPTE :",
+          "titleGold": "QUI CONTRÔLE LA CAISSE ?",
+          "darken": 0.44
+        },
+        {
+          "type": "split",
+          "durationInFrames": 249,
+          "wipe": "left",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep04/photos/ter_dakar.jpg",
+            "location": "TER • DAKAR",
+            "credit": "Pamgueye / Wikimedia (CC BY-SA 4.0)"
+          },
+          "right": {
+            "src": "assets/ep05/photos/nairobi_sgr_terminus.jpg",
+            "location": "SGR • KENYA",
+            "credit": "Ravi Dwivedi / Wikimedia (CC BY-SA 4.0)"
+          },
+          "centerEyebrow": "QUESTION D'EMSA • MERCI",
+          "centerTitle": "TROIS TRAINS, UN ENJEU"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 255,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 120,
+          "src": "assets/ep05/photos/nairobi_market.jpg",
+          "credit": "Asmahan Musa / Wikimedia (CC BY-SA 4.0)",
+          "location": "MARCHÉ DE NAIROBI • KENYA",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "ELLE N'A JAMAIS PRIS LE TRAIN",
+            "bigText": "SES TAXES",
+            "subText": "AIDENT À REMBOURSER LA LIGNE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 115
+          }
+        },
+        {
+          "type": "world-map",
+          "durationInFrames": 393,
+          "wipe": "up",
+          "whoosh": true,
+          "highlightGold": ["404"],
+          "highlightRed": ["156"],
+          "chessGrid": true,
+          "arcs": [
+            { "from": [36.82, -1.29], "to": [116.4, 39.9], "color": "red", "curve": -95 }
+          ],
+          "markers": [
+            { "coords": [36.82, -1.29], "label": "NAIROBI", "color": "gold", "piece": "rook" },
+            { "coords": [116.4, 39.9], "label": "EXIM BANK (PÉKIN)", "color": "red", "piece": "queen" }
+          ],
+          "callout": {
+            "eyebrow": "BILLETS & FRET SGR",
+            "bigText": "CO-GÉRÉ",
+            "subText": "COMPTE DE GARANTIE AVEC LA BANQUE",
+            "accent": "red",
+            "position": "left",
+            "delay": 45
+          },
+          "source": "Business Radar • Kenya Railways / China Exim Bank"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 330,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 30,
+          "shakeOnFrame": 30,
+          "src": "assets/ep01/photos/beijing_skyline.jpg",
+          "credit": "N509FZ / Wikimedia (CC BY-SA 4.0)",
+          "location": "PÉKIN • GARANTIE FINANCIÈRE",
+          "mode": "punch-in",
+          "darken": 0.42,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "EN ATTENTE SUR LE COMPTE BLOQUÉ",
+            "bigText": "~340 M$",
+            "subText": "~44 MDS DE SHILLINGS IMMOBILISÉS",
+            "accent": "red",
+            "position": "left",
+            "delay": 25
+          }
+        },
+        {
+          "type": "chess-board",
+          "durationInFrames": 333,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "gridSize": 6,
+          "eyebrow": "MÉTAPHORE STRATÉGIQUE",
+          "title": "UNE PIÈCE CLOUÉE",
+          "subtitle": "À toi, sur l'échiquier — mais impossible à bouger",
+          "notationBadge": "CLOUAGE",
+          "pieces": [
+            { "id": "ke", "piece": "king", "faction": "gold", "square": "C1", "label": "KENYA" },
+            { "id": "rec", "piece": "rook", "faction": "gold", "square": "C3", "label": "RECETTES" },
+            { "id": "ex", "piece": "queen", "faction": "red", "square": "C6", "label": "EXIM BANK" }
+          ],
+          "highlightedSquares": [
+            { "square": "C3", "color": "gold", "label": "BLOQUÉE" },
+            { "square": "C4", "color": "red" },
+            { "square": "C5", "color": "red" },
+            { "square": "C6", "color": "red" }
+          ],
+          "moves": [
+            { "pieceId": "ex", "to": "C5", "startFrame": 55, "durationFrames": 24, "notation": "Dc5!", "checkSquare": "C3" }
+          ],
+          "source": "Analyse — Le Grand Échiquier Africain"
+        }
+      ]
+    },
+    {
+      "id": "Ep05Ch2",
+      "number": "02",
+      "title": "LE PRIX DU COUP",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "knight",
+      "audioFile": "assets/ep05/audio/ch2.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2380,
+      "mood": "tension",
+      "progressRange": [15, 32],
+      "scenes": [
+        {
+          "type": "africa-map",
+          "durationInFrames": 216,
+          "variant": "kenya-sgr",
+          "startScale": 1.35,
+          "endScale": 2.05,
+          "startPanX": -40,
+          "endPanX": -90,
+          "startPanY": -20,
+          "endPanY": -40,
+          "callout": {
+            "eyebrow": "MOMBASA → NAIROBI • LA PROMESSE",
+            "bigText": "472 KM",
+            "subText": "DÉSENGORGER LA ROUTE DU PORT",
+            "accent": "gold",
+            "position": "left",
+            "delay": 25
+          },
+          "source": "Corridor SGR Mombasa–Nairobi (~472 km)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 297,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 60,
+          "src": "assets/ep05/photos/mombasa_port.jpg",
+          "credit": "Min. East African Affairs / Wikimedia (PD)",
+          "location": "PORT DE MOMBASA (KILINDINI) • KENYA",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "CONSTRUCTION + FINANCEMENT",
+            "bigText": "CRBC + EXIM",
+            "subText": "CONSTRUCTEUR & BANQUE CHINOIS",
+            "accent": "red",
+            "position": "left",
+            "delay": 55
+          }
+        },
+        {
+          "type": "macro-gauges",
+          "durationInFrames": 204,
+          "wipe": "right",
+          "whoosh": true,
+          "warningBanner": "FACTURE TOTALE : ~3,6 MILLIARDS $",
+          "title": "SUR 10 $, 9 SONT PRÊTÉS PAR L'EXIM BANK",
+          "gauges": [
+            { "value": 90, "label": "PRÊT CHINOIS (EXIM BANK)", "accent": "red" },
+            { "value": 10, "label": "PART FINANCÉE PAR LE KENYA", "accent": "gold" }
+          ],
+          "source": "Contrats SGR Mombasa–Nairobi (Banque mondiale / presse)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 186,
+          "wipe": "up",
+          "whoosh": true,
+          "stampSfxFrame": 20,
+          "src": "assets/ep05/photos/mombasa_terminus.jpg",
+          "credit": "Antony Trivet / Wikimedia (CC BY-SA 4.0)",
+          "location": "GARE TERMINUS DE MOMBASA • KENYA",
+          "mode": "punch-in",
+          "darken": 0.32,
+          "callout": {
+            "eyebrow": "INAUGURATION",
+            "bigText": "2017",
+            "subText": "LE TRAIN ROULE ET TRANSPORTE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 18
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 393,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "title": "PRIX AU KILOMÈTRE",
+          "subtitle": "COMPARAISON EN AFRIQUE DE L'EST (BANQUE MONDIALE)",
+          "maxValue": 9,
+          "unit": " M$",
+          "prefix": "",
+          "decimals": 1,
+          "withAfricaMap": true,
+          "mapVariant": "east-africa-compare",
+          "items": [
+            { "label": "KENYA SGR (DIESEL)", "value": 7.6, "color": "red" },
+            { "label": "TANZANIE SGR (ÉLECTRIQUE)", "value": 5.7, "color": "gold" }
+          ],
+          "source": "Citizen Digital d'après la Banque mondiale"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 144,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep05/photos/tanzania_sgr_train.jpg",
+          "credit": "Robert E Mawere / Wikimedia (CC BY 4.0)",
+          "location": "SGR ÉLECTRIQUE • TANZANIE",
+          "mode": "punch-in",
+          "darken": 0.32,
+          "callout": {
+            "eyebrow": "ÉCART NOTABLE",
+            "bigText": "5,7 M$/KM",
+            "subText": "LIGNE TANZANIENNE ÉLECTRIFIÉE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 15
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 249,
+          "wipe": "right",
+          "whoosh": true,
+          "eyebrow": "TON GAIN ICI • MÉTHODE",
+          "title": "DEVANT UN GRAND PROJET",
+          "cards": [
+            { "badge": "01", "title": "COMBIEN / KM ?", "subtitle": "Ne regarde pas seulement le total", "accent": "gold", "delay": 15 },
+            { "badge": "02", "title": "COMPARÉ À QUI ?", "subtitle": "Exige un projet voisin comparable", "accent": "red", "delay": 95 }
+          ],
+          "source": "Grille d'analyse — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 318,
+          "wipe": "up",
+          "whoosh": true,
+          "eyebrow": "RENÉGOCIATION 2025",
+          "title": "DU DOLLAR AU YUAN : UN RÉPIT",
+          "steps": [
+            { "date": "2017", "title": "DETTE EN $ • ~6 %", "delay": 15, "accent": "red" },
+            { "date": "2025", "title": "PASSAGE EN YUAN", "delay": 90, "accent": "gold" },
+            { "date": "~3 %", "title": "TAUX RÉDUIT • DÉLAI ↑", "delay": 165, "accent": "gold" }
+          ],
+          "source": "Kenyan Wall Street (2025)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 298,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 80,
+          "src": "assets/ep05/photos/kenya_sgr_park.jpg",
+          "credit": "Danielsyengo / Wikimedia (CC BY-SA 4.0)",
+          "location": "VIADUC SGR • PARC DE NAIROBI",
+          "mode": "punch-out",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "CE N'EST QUE L'OUVERTURE",
+            "bigText": "QUI CONDUIT ?",
+            "subText": "ET QUI PAIE L'ÉCART ?",
+            "accent": "red",
+            "position": "left",
+            "delay": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep05Ch3",
+      "number": "03",
+      "title": "QUI CONDUIT, QUI PAIE",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "rook",
+      "audioFile": "assets/ep05/audio/ch3.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2370,
+      "mood": "tension",
+      "progressRange": [32, 50],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 372,
+          "stampSfxFrame": 120,
+          "src": "assets/ep05/photos/kr_locomotive.jpg",
+          "credit": "HamdhanA340 / Wikimedia (CC BY 3.0)",
+          "location": "KENYA RAILWAYS • EXPLOITATION",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "CONFIÉE DÈS 2017",
+            "bigText": "AFRISTAR",
+            "subText": "FILIALE DU CONSTRUCTEUR CHINOIS",
+            "accent": "red",
+            "position": "left",
+            "delay": 115
+          }
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 228,
+          "wipe": "left",
+          "whoosh": true,
+          "eyebrow": "TRANSFERT DE COMPÉTENCES",
+          "title": "LA REPRISE PRÉVUE… ET RETARDÉE",
+          "steps": [
+            { "date": "2017", "title": "EXPLOITATION AFRISTAR", "delay": 15, "accent": "gold" },
+            { "date": "2022", "title": "REPRISE PRÉVUE", "delay": 85, "accent": "gold" },
+            { "date": "2025", "title": "ÉCHÉANCE REPOUSSÉE", "delay": 155, "accent": "red" }
+          ],
+          "source": "Contrats d'exploitation SGR & audits kényans"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 252,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 75,
+          "shakeOnFrame": 75,
+          "src": "assets/ep05/photos/nairobi_sgr_terminus.jpg",
+          "credit": "Ravi Dwivedi / Wikimedia (CC BY-SA 4.0)",
+          "location": "NAIROBI TERMINUS • AUDIT 2026",
+          "mode": "punch-out",
+          "darken": 0.4,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "AUDIT INTERNE • FÉVRIER 2026",
+            "bigText": "TOUJOURS LÀ",
+            "subText": "AFRISTAR PÈSE ENCORE LOURD",
+            "accent": "red",
+            "position": "left",
+            "delay": 70
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 399,
+          "wipe": "up",
+          "whoosh": true,
+          "stampSfxFrame": 225,
+          "src": "assets/ep05/photos/nairobi_skyline.jpg",
+          "credit": "Daniel Case / Wikimedia (CC BY-SA 4.0)",
+          "location": "NAIROBI • EXERCICE CLOS JUIN 2025",
+          "mode": "pan-fast-right",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "PERTE D'EXPLOITATION (AVANT DETTE)",
+            "bigText": "581,5 M KSh",
+            "subText": "PRESQUE À L'ÉQUILIBRE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 220
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 195,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "title": "LE POIDS DES INTÉRÊTS (2024–2025)",
+          "subtitle": "KENYA RAILWAYS • EN MILLIARDS DE SHILLINGS",
+          "maxValue": 28,
+          "unit": " MDS KSh",
+          "prefix": "~",
+          "decimals": 1,
+          "items": [
+            { "label": "PERTE D'EXPLOITATION", "value": 0.6, "color": "gold" },
+            { "label": "INTÉRÊTS DE LA DETTE (×45)", "value": 26.0, "color": "red" }
+          ],
+          "source": "Kenyan Wall Street (exercice clos le 30 juin 2025)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 228,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 45,
+          "src": "assets/ep05/photos/mombasa_island.jpg",
+          "credit": "Leo Hempstone / Wikimedia (CC0)",
+          "location": "MOMBASA • L'ANALOGIE DU TAXI",
+          "mode": "pan-fast-up",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "CARBURANT & ENTRETIEN COUVERTS",
+            "bigText": "×45",
+            "subText": "LE CRÉDIT ÉCRASE LA VOITURE",
+            "accent": "red",
+            "position": "left",
+            "delay": 40
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 321,
+          "wipe": "right",
+          "whoosh": true,
+          "eyebrow": "TON REPÈRE FINANCIER",
+          "title": "REGARDER LES COMPTES EN DEUX TEMPS",
+          "cards": [
+            { "badge": "AVANT", "title": "EXPLOITATION", "subtitle": "Presque à l'équilibre (-581,5 M KSh)", "accent": "gold", "delay": 15 },
+            { "badge": "APRÈS", "title": "DETTE & INTÉRÊTS", "subtitle": "Près de 26 MDS KSh d'intérêts", "accent": "red", "delay": 100 }
+          ],
+          "source": "Kenyan Wall Street (2025)"
+        },
+        {
+          "type": "split",
+          "durationInFrames": 300,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "left": {
+            "src": "assets/ep05/photos/kenya_sgr_real.jpg",
+            "location": "KENYA • SGR",
+            "credit": "TTC dude / Wikimedia (CC BY-SA 4.0)"
+          },
+          "right": {
+            "src": "assets/ep04/photos/ter_gare_dakar.jpg",
+            "location": "DAKAR • TER",
+            "credit": "Zaizone / Wikimedia (CC BY-SA 4.0)"
+          },
+          "centerEyebrow": "DIRECTION LE SÉNÉGAL",
+          "centerTitle": "LE MATCH AVEC LE TER"
+        }
+      ]
+    },
+    {
+      "id": "Ep05Ch4",
+      "number": "04",
+      "title": "LE MATCH AVEC LE TER",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "queen",
+      "audioFile": "assets/ep05/audio/ch4.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2940,
+      "mood": "human",
+      "progressRange": [50, 72],
+      "scenes": [
+        {
+          "type": "chess-board",
+          "durationInFrames": 330,
+          "gridSize": 6,
+          "eyebrow": "MÊME ÉCHIQUIER",
+          "title": "QUI CONSTRUIT ?",
+          "subtitle": "Kenya : un acteur chinois • Dakar : poids français",
+          "notationBadge": "OUVERTURE",
+          "pieces": [
+            { "id": "ke1", "piece": "rook", "faction": "red", "square": "B5", "label": "CRBC (CHINE)" },
+            { "id": "ke2", "piece": "king", "faction": "gold", "square": "B2", "label": "KENYA" },
+            { "id": "sn1", "piece": "bishop", "faction": "blue", "square": "E5", "label": "FRANCE / UE" },
+            { "id": "sn2", "piece": "king", "faction": "gold", "square": "E2", "label": "SÉNÉGAL" }
+          ],
+          "highlightedSquares": [
+            { "square": "B5", "color": "red" },
+            { "square": "E5", "color": "blue" }
+          ],
+          "source": "Contrats SGR Kenya & TER Dakar"
+        },
+        {
+          "type": "world-map",
+          "durationInFrames": 357,
+          "wipe": "left",
+          "whoosh": true,
+          "highlightGold": ["404", "686"],
+          "highlightRed": ["156"],
+          "highlightBlue": ["250", "682"],
+          "chessGrid": true,
+          "arcs": [
+            { "from": [116.4, 39.9], "to": [36.82, -1.29], "color": "red", "curve": -80 },
+            { "from": [2.35, 48.85], "to": [-17.43, 14.68], "color": "blue", "curve": -55 },
+            { "from": [39.17, 21.54], "to": [-17.43, 14.68], "color": "gold", "curve": -45 }
+          ],
+          "markers": [
+            { "coords": [36.82, -1.29], "label": "NAIROBI", "color": "gold" },
+            { "coords": [-17.43, 14.68], "label": "DAKAR", "color": "gold" },
+            { "coords": [116.4, 39.9], "label": "EXIM BANK", "color": "red" },
+            { "coords": [2.35, 48.85], "label": "PARIS", "color": "blue" }
+          ],
+          "callout": {
+            "eyebrow": "QUI PRÊTE ?",
+            "bigText": "1 VS 3+",
+            "subText": "BID • BAD • PARTENAIRES FRANÇAIS",
+            "accent": "gold",
+            "position": "left",
+            "delay": 45
+          },
+          "source": "SenePlus • Financement annoncé du TER Dakar"
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 405,
+          "wipe": "right",
+          "whoosh": true,
+          "title": "TAUX D'INTÉRÊT INITIAL ANNONCÉ",
+          "subtitle": "AVANT LA RENÉGOCIATION KÉNYANE DE 2025",
+          "maxValue": 7,
+          "unit": " %",
+          "prefix": "~",
+          "decimals": 0,
+          "items": [
+            { "label": "KENYA SGR (AVANT 2025)", "value": 6, "color": "red" },
+            { "label": "TER DAKAR (ANNONCÉ / 25 ANS)", "value": 2, "color": "gold" }
+          ],
+          "source": "SenePlus (TER) • Kenyan Wall Street (SGR)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 297,
+          "wipe": "up",
+          "whoosh": true,
+          "stampSfxFrame": 45,
+          "src": "assets/ep04/photos/sncf_regiolis.jpg",
+          "credit": "BB 22385 / Wikimedia (CC BY-SA 4.0)",
+          "location": "SETER • FILIALE SNCF",
+          "mode": "punch-in",
+          "darken": 0.38,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "EXPLOITATION DU TER DAKAR",
+            "bigText": "34 % ÉTAT",
+            "subText": "SETER (FILIALE SNCF FRANÇAISE)",
+            "accent": "red",
+            "position": "left",
+            "delay": 40
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 363,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "title": "COMPTE 2023 DU TER DAKAR",
+          "subtitle": "EN MILLIARDS DE FRANCS CFA",
+          "maxValue": 22,
+          "unit": " MDS",
+          "prefix": "~",
+          "decimals": 0,
+          "withAfricaMap": true,
+          "mapVariant": "senegal-ter",
+          "items": [
+            { "label": "RECETTES BILLETS", "value": 17, "color": "gold" },
+            { "label": "EMPRUNTÉ", "value": 19, "color": "red" },
+            { "label": "VERSÉ PAR L'ÉTAT", "value": 14, "color": "red" }
+          ],
+          "source": "SenePlus — « Le TER coûte cher à l'État »"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 210,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 20,
+          "shakeOnFrame": 20,
+          "src": "assets/ep04/photos/ter_gare_dakar.jpg",
+          "credit": "Zaizone / Wikimedia (CC BY-SA 4.0)",
+          "location": "GARE DE DAKAR • BILAN 2023",
+          "mode": "punch-out",
+          "darken": 0.4,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "RATIO DE FINANCEMENT 2023",
+            "bigText": "1 F : 2 F",
+            "subText": "1 F RECETTES • ~2 F D'AILLEURS",
+            "accent": "red",
+            "position": "left",
+            "delay": 15
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 285,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep04/photos/marche_rufisque.jpg",
+          "credit": "Habobe2020 / Wikimedia (CC BY-SA 4.0)",
+          "location": "RUFISQUE • SÉNÉGAL",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "LE BILLET NE COUVRE PAS TOUT",
+            "bigText": "LE RESTE",
+            "subText": "PAYÉ PAR L'ENSEMBLE DU PAYS",
+            "accent": "gold",
+            "position": "left",
+            "delay": 55
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 276,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep04/photos/ter_dakar.jpg",
+          "credit": "Pamgueye / Wikimedia (CC BY-SA 4.0)",
+          "location": "TER • DAKAR–DIAMNIADIO",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "UN GAIN DE TEMPS RÉEL",
+            "bigText": "LE PRIX",
+            "subText": "ET LE PARTAGE DE LA FACTURE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 50
+          }
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 342,
+          "wipe": "chess",
+          "whoosh": true,
+          "variant": "egypt-rail",
+          "startScale": 1.25,
+          "endScale": 1.9,
+          "startPanX": -40,
+          "endPanX": -80,
+          "startPanY": 30,
+          "endPanY": 70,
+          "callout": {
+            "eyebrow": "170 ANS D'EXPÉRIENCE",
+            "bigText": "ÉGYPTE",
+            "subText": "A-T-ELLE TROUVÉ LA SOLUTION ?",
+            "accent": "gold",
+            "position": "left",
+            "delay": 95
+          },
+          "source": "Réseau ferroviaire égyptien (depuis les années 1850)"
+        }
+      ]
+    },
+    {
+      "id": "Ep05Ch5",
+      "number": "05",
+      "title": "L'ÉGYPTE, LA PARTIE LA PLUS LONGUE",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "bishop",
+      "audioFile": "assets/ep05/audio/ch5.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2220,
+      "mood": "tension",
+      "progressRange": [72, 88],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 402,
+          "stampSfxFrame": 60,
+          "src": "assets/ep05/photos/egypt_rail_historic.jpg",
+          "credit": "Riad Shehata / Wikimedia (Public domain)",
+          "location": "ÉGYPTE • ARCHIVE HISTORIQUE",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "tint": "warm",
+          "callout": {
+            "eyebrow": "ANNÉES 1850 • ROBERT STEPHENSON",
+            "bigText": "+170 ANS",
+            "subText": "DE CHEMINS DE FER EN ÉGYPTE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 55
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 360,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 195,
+          "shakeOnFrame": 195,
+          "src": "assets/ep05/photos/cairo_station_hall.jpg",
+          "credit": "@bastique / Wikimedia (CC BY-SA 2.0)",
+          "location": "GARE RAMSÈS • LE CAIRE, ÉGYPTE",
+          "mode": "punch-out",
+          "darken": 0.4,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "DETTE ANNONCÉE EN 2020",
+            "bigText": "250 MDS",
+            "subText": "DE LIVRES ÉGYPTIENNES",
+            "accent": "red",
+            "position": "left",
+            "delay": 190
+          }
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 315,
+          "wipe": "right",
+          "whoosh": true,
+          "eyebrow": "ASSAINISSEMENT… PUIS RECHUTE",
+          "title": "ÉCHEC ET MAT ? NON.",
+          "steps": [
+            { "date": "2020", "title": "250 MDS EGP DE DETTE", "delay": 15, "accent": "red" },
+            { "date": "2024–25", "title": "BILLETS ↑ • EXCÉDENT", "delay": 100, "accent": "gold" },
+            { "date": "2025–26", "title": "RETOUR DES PERTES", "delay": 210, "accent": "red" }
+          ],
+          "source": "Al Bawaba (2020) • Al Manassa (2025/26)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 246,
+          "wipe": "up",
+          "whoosh": true,
+          "stampSfxFrame": 45,
+          "src": "assets/ep05/photos/egypt_train.jpg",
+          "credit": "Abdelrhman 1990 / Wikimedia (CC BY-SA 4.0)",
+          "location": "EGYPTIAN NATIONAL RAILWAYS",
+          "mode": "pan-fast-right",
+          "darken": 0.38,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "PERTES DE L'ANNÉE SUIVANTE",
+            "bigText": "-530 M EGP",
+            "subText": "CARBURANT & NOUVEAUX EMPRUNTS",
+            "accent": "red",
+            "position": "left",
+            "delay": 40
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 231,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep05/photos/cairo_ramses_station.jpg",
+          "credit": "Osama Khalil / Wikimedia (CC BY-SA 4.0)",
+          "location": "HALL DE LA GARE RAMSÈS • LE CAIRE",
+          "mode": "punch-in",
+          "darken": 0.32,
+          "callout": {
+            "eyebrow": "UN ÉTUDIANT PREND LE TRAIN",
+            "bigText": "BILLETS ↑",
+            "subText": "POURTANT LE RAIL RESTE DANS LE ROUGE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 55
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 372,
+          "wipe": "chess",
+          "whoosh": true,
+          "eyebrow": "TON REPÈRE • VIEUX RÉSEAUX",
+          "title": "TROIS OBJECTIFS CONTRADICTOIRES",
+          "cards": [
+            { "badge": "01", "title": "RÉPARER", "subtitle": "Sécurité & entretien lourd", "accent": "gold", "delay": 20 },
+            { "badge": "02", "title": "MODERNISER", "subtitle": "Nouveaux emprunts à rembourser", "accent": "red", "delay": 100 },
+            { "badge": "03", "title": "PRIX ACCESSIBLE", "subtitle": "Tarifs supportables pour tous", "accent": "gold", "delay": 180 }
+          ],
+          "source": "Analyse — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 219,
+          "wipe": "right",
+          "whoosh": true,
+          "variant": "egypt-rail",
+          "startScale": 1.15,
+          "endScale": 0.92,
+          "startPanX": -40,
+          "endPanX": 0,
+          "startPanY": 30,
+          "endPanY": 0,
+          "callout": {
+            "eyebrow": "KENYA • SÉNÉGAL • ÉGYPTE",
+            "bigText": "POURQUOI ?",
+            "subText": "LA FACTURE REVIENT TOUJOURS",
+            "accent": "red",
+            "position": "left",
+            "delay": 35
+          },
+          "source": "Synthèse comparative"
+        }
+      ]
+    },
+    {
+      "id": "Ep05Ch6",
+      "number": "06",
+      "title": "LA CAISSE",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "king",
+      "audioFile": "assets/ep05/audio/ch6.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1700,
+      "mood": "tension",
+      "progressRange": [88, 100],
+      "scenes": [
+        {
+          "type": "cards",
+          "durationInFrames": 459,
+          "eyebrow": "TROIS PAYS • TROIS PARTIES",
+          "title": "UN MÊME PIÈGE : LA CAISSE",
+          "cards": [
+            { "badge": "KENYA", "title": "COMPTE BLOQUÉ", "subtitle": "Recettes co-gérées avec le prêteur", "accent": "red", "delay": 85 },
+            { "badge": "DAKAR", "title": "L'ÉTAT COMPLÈTE", "subtitle": "Emprunts & subventions chaque année", "accent": "gold", "delay": 215 },
+            { "badge": "ÉGYPTE", "title": "DETTES CYCLIQUES", "subtitle": "On efface les vieilles, d'autres arrivent", "accent": "red", "delay": 335 }
+          ],
+          "source": "Sources complètes en description"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 207,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 100,
+          "src": "assets/ep05/photos/mombasa_terminus.jpg",
+          "credit": "Antony Trivet / Wikimedia (CC BY-SA 4.0)",
+          "location": "MOMBASA TERMINUS • KENYA",
+          "mode": "punch-out",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "AU-DELÀ DE LA VITESSE ET DES GARES",
+            "bigText": "LE CONTRAT",
+            "subText": "C'EST LÀ QUE SE JOUE LA PARTIE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 95
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 255,
+          "wipe": "chess",
+          "whoosh": true,
+          "eyebrow": "GRILLE DE LECTURE",
+          "title": "QUATRE QUESTIONS ESSENTIELLES",
+          "cards": [
+            { "badge": "01", "title": "QUI CONSTRUIT ?", "accent": "gold", "delay": 20 },
+            { "badge": "02", "title": "QUI PRÊTE ?", "accent": "gold", "delay": 70 },
+            { "badge": "03", "title": "QUI ENCAISSE ?", "accent": "red", "delay": 120 },
+            { "badge": "04", "title": "QUI PAIE ?", "accent": "red", "delay": 170 }
+          ],
+          "source": "Le Grand Échiquier Africain"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 162,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep04/photos/ter_dakar.jpg",
+          "credit": "Pamgueye / Wikimedia (CC BY-SA 4.0)",
+          "location": "TER • DAKAR",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "UTILE • PLEIN • À L'HEURE",
+            "bigText": "TRÈS CHER",
+            "subText": "PEUT RESTER UN COUP COÛTEUX",
+            "accent": "gold",
+            "position": "left",
+            "delay": 20
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 237,
+          "wipe": "up",
+          "whoosh": true,
+          "riserBefore": true,
+          "stampSfxFrame": 125,
+          "src": "assets/ep05/photos/dakar_port.jpg",
+          "credit": "Babacar Dioum / Wikimedia (CC BY-SA 4.0)",
+          "location": "PORT AUTONOME DE DAKAR • SÉNÉGAL",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "CONTENEURS • GRUES • UN CONTRAT",
+            "bigText": "LA CLÉ ?",
+            "subText": "QUI TIENT LE PORT DE DAKAR ?",
+            "accent": "red",
+            "position": "left",
+            "delay": 120
+          }
+        },
+        {
+          "type": "globe-outro",
+          "durationInFrames": 305,
+          "wipe": "chess",
+          "whoosh": true,
+          "focusCountryId": "686",
+          "highlightGoldIds": ["404", "686", "818"],
+          "highlightRedIds": ["156", "250"],
+          "startLon": 22,
+          "endLon": -12,
+          "lat": 10,
+          "outroAtFrame": 20,
+          "channelName": "LE GRAND ÉCHIQUIER AFRICAIN",
+          "slogan": "Derrière les événements, les véritables enjeux",
+          "cta": "À SUIVRE : LE PORT DE DAKAR"
+        }
+      ]
+    }
+  ]
+}

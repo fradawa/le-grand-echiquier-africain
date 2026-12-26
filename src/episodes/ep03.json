@@ -1,0 +1,830 @@
+{
+  "episodeId": "Ep03",
+  "outputFilename": "rendus_finaux/03_Africarail_Le_Rail_Qui_Ne_Mene_Nulle_Part.mp4",
+  "chapters": [
+    {
+      "id": "Ep03Ch1",
+      "number": "01",
+      "title": "L'ACCROCHE",
+      "isHookStart": true,
+      "chessMode": true,
+      "chessPiece": "rook",
+      "audioFile": "assets/ep03/audio/ch1.wav",
+      "audioDelayFrames": 12,
+      "durationInFrames": 1060,
+      "mood": "tension",
+      "progressRange": [0, 9],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 130,
+          "stampSfxFrame": 22,
+          "shakeOnFrame": 22,
+          "src": "assets/ep03/photos/tribunal_commerce_paris.jpg",
+          "credit": "Tangopaso / Wikimedia (Public domain)",
+          "location": "PARIS • FRANCE",
+          "mode": "punch-in",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • ÉPISODE 03",
+            "bigText": "LA GIFLE",
+            "subText": "UNE SEULE FOIS • EN UNE PHRASE",
+            "accent": "red",
+            "position": "center",
+            "delay": 18
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 260,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 85,
+          "shakeOnFrame": 85,
+          "src": "assets/ep02/photos/paris_justice.jpg",
+          "credit": "Benh LIEU SONG / Wikimedia (CC BY-SA 3.0)",
+          "location": "TRIBUNAL DE PARIS • FRANCE",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "LUNDI 7 DÉCEMBRE • PARIS",
+            "bigText": "BOLLORÉ",
+            "subText": "DEVANT UN TRIBUNAL • PUIS ON L'OUBLIE",
+            "accent": "red",
+            "position": "left",
+            "delay": 80
+          }
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 145,
+          "wipe": "chess",
+          "whoosh": true,
+          "variant": "africarail-broken",
+          "startScale": 0.9,
+          "endScale": 1.48,
+          "startPanX": 20,
+          "endPanX": 140,
+          "startPanY": 20,
+          "endPanY": 65,
+          "callout": {
+            "eyebrow": "LA VRAIE HISTOIRE",
+            "bigText": "NIGER",
+            "subText": "LÀ OÙ TOUT S'EST JOUÉ",
+            "accent": "gold",
+            "position": "left",
+            "delay": 90
+          },
+          "source": "Afrique XXI ; Afrik.com"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 160,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 65,
+          "shakeOnFrame": 65,
+          "src": "assets/ep03/photos/niamey_dosso_rail_1.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "NIAMEY – DOSSO • NIGER",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "INAUGURÉE EN 2016",
+            "bigText": "143 KM",
+            "subText": "PREMIÈRE LIGNE DU NIGER",
+            "accent": "gold",
+            "position": "left",
+            "delay": 60
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 165,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 90,
+          "src": "assets/ep03/photos/niamey_dosso_rail_2.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "VOIE FERRÉE NIAMEY–DOSSO • NIGER",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "AUCUNE MER • VOIE ISOLÉE",
+            "bigText": "INUTILISÉE",
+            "subText": "N'A PRESQUE JAMAIS SERVI (SOURCES)",
+            "accent": "red",
+            "position": "left",
+            "delay": 85
+          }
+        },
+        {
+          "type": "hook-title",
+          "durationInFrames": 200,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep03/photos/dosso_rail.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "LIGNE DOSSO–NIAMEY • NIGER",
+          "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • ÉPISODE 03",
+          "titleMain": "AFRICARAIL : LE RAIL QUI NE MÈNE",
+          "titleGold": "NULLE PART",
+          "darken": 0.42
+        }
+      ]
+    },
+    {
+      "id": "Ep03Ch2",
+      "number": "02",
+      "title": "UN PAYS SANS MER",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "king",
+      "audioFile": "assets/ep03/audio/ch2.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1862,
+      "mood": "tension",
+      "progressRange": [9, 25],
+      "scenes": [
+        {
+          "type": "world-map",
+          "durationInFrames": 310,
+          "chessGrid": true,
+          "highlightGold": ["562"],
+          "highlightBlue": ["250"],
+          "arcs": [
+            { "from": [2.12, 13.51], "to": [2.35, 48.85], "color": "gold", "curve": -45 }
+          ],
+          "markers": [
+            { "coords": [2.12, 13.51], "label": "NIGER (>2× FRANCE)", "color": "gold", "piece": "king" },
+            { "coords": [2.35, 48.85], "label": "FRANCE", "color": "blue" }
+          ],
+          "callout": {
+            "eyebrow": "SUPERFICIE > 2× LA FRANCE",
+            "bigText": "ZÉRO ACCÈS",
+            "subText": "À LA MER • PAYS ENCLAVÉ",
+            "accent": "red",
+            "position": "left",
+            "delay": 85
+          },
+          "source": "Données géographiques • Afrique de l'Ouest"
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 265,
+          "wipe": "left",
+          "whoosh": true,
+          "variant": "africarail-corridor",
+          "startScale": 1.0,
+          "endScale": 1.65,
+          "startPanX": 30,
+          "endPanX": 150,
+          "startPanY": 20,
+          "endPanY": 75,
+          "callout": {
+            "eyebrow": "PORT LE PLUS PROCHE",
+            "bigText": "COTONOU",
+            "subText": "DÉBOUCHÉ MARITIME AU BÉNIN",
+            "accent": "gold",
+            "position": "left",
+            "delay": 100
+          },
+          "source": "Corridor Niger–Bénin • Étude UE (capacity4dev)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 315,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 120,
+          "src": "assets/ep03/photos/cotonou_port.jpg",
+          "credit": "Fawaz.tairou / Wikimedia (CC BY-SA 4.0)",
+          "location": "PORT AUTONOME DE COTONOU • BÉNIN",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "CHIFFRES DU PORT (2005)",
+            "bigText": "5,2 M T",
+            "subText": "DONT 2 M T EN TRANSIT ENCLAVÉ",
+            "accent": "gold",
+            "position": "left",
+            "delay": 110
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 285,
+          "wipe": "up",
+          "whoosh": true,
+          "title": "PORT DE COTONOU (2005)",
+          "subtitle": "5,2 MILLIONS DE TONNES TRAITÉES",
+          "withAfricaMap": true,
+          "mapVariant": "africarail-corridor",
+          "items": [
+            { "label": "TRANSIT ENCLAVÉ (BF, ML, NE, N-O NG)", "value": 38, "color": "red" },
+            { "label": "TRAFIC BÉNIN & AUTRES FLUX", "value": 62, "color": "blue" }
+          ],
+          "source": "Données portuaires Cotonou (2005) — 2 Mt sur 5,2 Mt"
+        },
+        {
+          "type": "chess-board",
+          "durationInFrames": 445,
+          "wipe": "chess",
+          "whoosh": true,
+          "gridSize": 6,
+          "eyebrow": "PRINCIPE D'ÉCONOMIE • CASE CLÉ",
+          "title": "QUI CONTRÔLE LE COULOIR",
+          "subtitle": "Dépendre d'un seul passage donne à celui qui le tient le levier sur les prix, les délais et le rapport de force.",
+          "notationBadge": "1. Tc4+ (CASE CLÉ)",
+          "highlightedSquares": [
+            { "square": "C4", "color": "red", "label": "CASE CLÉ" },
+            { "square": "C2", "color": "red", "label": "COTONOU" },
+            { "square": "C5", "color": "gold", "label": "NIGER" }
+          ],
+          "pieces": [
+            { "id": "niger_king", "piece": "king", "faction": "gold", "square": "C5", "label": "NIGER" },
+            { "id": "cotonou_queen", "piece": "queen", "faction": "red", "square": "C2", "label": "PORT" },
+            { "id": "corridor_rook", "piece": "rook", "faction": "red", "square": "C3", "label": "COULOIR" },
+            { "id": "burkina_knight", "piece": "knight", "faction": "blue", "square": "A4", "label": "BURKINA" }
+          ],
+          "moves": [
+            {
+              "pieceId": "corridor_rook",
+              "to": "C4",
+              "startFrame": 225,
+              "durationFrames": 24,
+              "notation": "1. Tc4+ (CASE CLÉ)",
+              "checkSquare": "C5"
+            }
+          ],
+          "source": "Économie des corridors enclavés — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 167,
+          "wipe": "left",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep03/photos/rails_benin.jpg",
+          "credit": "HOUAITO AFFO Daniel / Wikimedia (CC BY-SA 4.0)",
+          "location": "INFRASTRUCTURE FERROVIAIRE • BÉNIN",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "OUVRIR UN DEUXIÈME COULOIR",
+            "bigText": "UN RAIL",
+            "subText": "DESSERRER L'ÉTAU LOGISTIQUE",
+            "accent": "gold",
+            "position": "center",
+            "delay": 45
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep03Ch3",
+      "number": "03",
+      "title": "LE PROJET AFRICARAIL",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "knight",
+      "audioFile": "assets/ep03/audio/ch3.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1883,
+      "mood": "tension",
+      "progressRange": [25, 41],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 475,
+          "src": "assets/ep03/photos/cotonou_colonial_station.jpg",
+          "credit": "Unknown photographer / Wikimedia (Public domain)",
+          "location": "ARCHIVE • GARE DE COTONOU (DAHOMEY)",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "tint": "warm",
+          "callout": {
+            "eyebrow": "ANNÉES 1990 • MICHEL BOSIO",
+            "bigText": "AFRICARAIL",
+            "subText": "UN PROJET HÉRITÉ DE L'ÉPOQUE COLONIALE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 35
+          }
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 315,
+          "wipe": "left",
+          "whoosh": true,
+          "variant": "africarail-planned",
+          "startScale": 1.05,
+          "endScale": 1.62,
+          "startPanX": 35,
+          "endPanX": 145,
+          "startPanY": 20,
+          "endPanY": 65,
+          "callout": {
+            "eyebrow": "GEFTARAIL (1997)",
+            "bigText": "~2 000 KM",
+            "subText": "COTONOU → NIAMEY → OUAGADOUGOU",
+            "accent": "gold",
+            "position": "left",
+            "delay": 70
+          },
+          "source": "Étude corridor UE (capacity4dev) ; Afrique XXI"
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 485,
+          "wipe": "right",
+          "whoosh": true,
+          "title": "CAPITAL D'AFRICARAIL SA (1999)",
+          "subtitle": "PROTOCOLE ENTRE 4 ÉTATS & OPÉRATEUR PRIVÉ",
+          "withAfricaMap": true,
+          "mapVariant": "africarail-planned",
+          "items": [
+            { "label": "SOCIÉTÉ DE MICHEL BOSIO (PRIVÉ)", "value": 90, "color": "red" },
+            { "label": "4 ÉTATS (NIGER, BURKINA, BÉNIN, TOGO)", "value": 10, "color": "gold" }
+          ],
+          "source": "Protocole d'accord de 1999 ; Afrique XXI ; Afrik.com"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 395,
+          "wipe": "chess",
+          "whoosh": true,
+          "stampSfxFrame": 35,
+          "shakeOnFrame": 35,
+          "src": "assets/ep03/photos/ocbn_train.jpg",
+          "credit": "Mark Fischer / Wikimedia (CC BY-SA 2.0)",
+          "location": "LOCOMOTIVE OCBN • CORRIDOR BÉNIN–NIGER",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "AU-DELÀ DE POSER DES RAILS",
+            "bigText": "EXPLOITER",
+            "subText": "QUI DÉTIENT LE DROIT SUR LE COULOIR ?",
+            "accent": "red",
+            "position": "right",
+            "delay": 30
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 138,
+          "wipe": "left",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep03/photos/sitarail_train.jpg",
+          "credit": "J.W.H. van der Waal / Wikimedia (CC BY 2.5)",
+          "location": "LIGNE SITARAIL • BURKINA FASO",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "OUAGADOUGOU ↔ ABIDJAN",
+            "bigText": "DÉJÀ PRIS",
+            "subText": "RACCORDEMENT SUR UNE LIGNE CONCÉDÉE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep03Ch4",
+      "number": "04",
+      "title": "L'ENTRÉE DE BOLLORÉ",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "queen",
+      "audioFile": "assets/ep03/audio/ch4.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1684,
+      "mood": "tension",
+      "progressRange": [41, 55],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 320,
+          "stampSfxFrame": 12,
+          "shakeOnFrame": 12,
+          "src": "assets/ep03/photos/gare_ouaga.jpg",
+          "credit": "Sputniktilt / Wikimedia (CC BY-SA 3.0)",
+          "location": "GARE DE OUAGADOUGOU • BURKINA FASO",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "EXPLOITANT ABIDJAN–OUAGADOUGOU",
+            "bigText": "BOLLORÉ",
+            "subText": "UN PARTENAIRE LOGIQUE SUR LE PAPIER",
+            "accent": "gold",
+            "position": "left",
+            "delay": 10
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 275,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep03/photos/michel_rocard.jpg",
+          "credit": "Rama / Wikimedia (CC BY-SA 2.0 fr)",
+          "location": "MICHEL ROCARD • PRÉSIDENT D'HONNEUR",
+          "mode": "punch-in",
+          "objectPosition": "50% 22%",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "MÉDIATION D'AFRICARAIL",
+            "bigText": "ROCARD",
+            "subText": "OUVRE LA PORTE • PARTENARIAT FRAGILE",
+            "accent": "gold",
+            "position": "right",
+            "delay": 25
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 290,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 145,
+          "src": "assets/ep02/photos/paris_defense.jpg",
+          "credit": "Astra Morpheus / Wikimedia (CC BY-SA 3.0)",
+          "location": "LA DÉFENSE • PARIS",
+          "mode": "punch-out",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "AOÛT 2015 • CONCESSIONS 30 ANS",
+            "bigText": "~2 MDS €",
+            "subText": "PROMESSE D'INVESTISSEMENT ANNONCÉE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 100
+          }
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 410,
+          "wipe": "chess",
+          "whoosh": true,
+          "eyebrow": "LA RUPTURE DE 2015",
+          "title": "DE LA CONCESSION À L'ARBITRAGE",
+          "steps": [
+            { "date": "AOÛT 2015", "title": "CONCESSIONS 30 ANS", "delay": 12, "accent": "gold" },
+            { "date": "AUTOMNE 2015", "title": "ACCUSATIONS ROCARD", "delay": 65, "accent": "red" },
+            { "date": "NOV. 2015", "title": "ARBITRAGE CCI", "delay": 185, "accent": "red" }
+          ],
+          "source": "RTBF / AFP ; Afrik.com ; Crimesite International"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 314,
+          "wipe": "up",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep03/photos/tribunal_commerce_paris.jpg",
+          "credit": "Tangopaso / Wikimedia (Public domain)",
+          "location": "PARIS • JUSTICE & ARBITRAGE",
+          "mode": "punch-in",
+          "darken": 0.42,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "PRÉCISION IMPORTANTE",
+            "bigText": "ACCUSATIONS",
+            "subText": "PORTÉES PAR BOSIO & ROCARD • PENDANT CE TEMPS SUR LE TERRAIN...",
+            "accent": "red",
+            "position": "center",
+            "delay": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep03Ch5",
+      "number": "05",
+      "title": "LE RAIL FANTÔME",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "bishop",
+      "audioFile": "assets/ep03/audio/ch5.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1722,
+      "mood": "tension",
+      "progressRange": [55, 69],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 375,
+          "stampSfxFrame": 165,
+          "src": "assets/ep03/photos/niamey_terminus.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "GARE TERMINUS DE NIAMEY • NIGER",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "INAUGURÉE EN JANVIER 2016",
+            "bigText": "143 KM",
+            "subText": "NIAMEY – DOSSO • PREMIÈRE LIGNE DU NIGER",
+            "accent": "gold",
+            "position": "left",
+            "delay": 115
+          }
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 445,
+          "wipe": "left",
+          "whoosh": true,
+          "variant": "africarail-broken",
+          "startScale": 1.15,
+          "endScale": 1.78,
+          "startPanX": 45,
+          "endPanX": 170,
+          "startPanY": 15,
+          "endPanY": 78,
+          "callout": {
+            "eyebrow": "DOSSO – PARAKOU : JAMAIS CONSTRUIT",
+            "bigText": "0 TRAIN",
+            "subText": "CIRCULANT DEPUIS 2017 (SOURCES)",
+            "accent": "red",
+            "position": "left",
+            "delay": 180
+          },
+          "source": "Afrique XXI (« Le train fantôme de Bolloré ») ; RTBF / AFP"
+        },
+        {
+          "type": "split",
+          "durationInFrames": 200,
+          "wipe": "up",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep03/photos/niamey_dosso_rail_1.jpg",
+            "location": "NIAMEY → DOSSO • RAILS POSÉS",
+            "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)"
+          },
+          "right": {
+            "src": "assets/ep03/photos/dosso_station.jpg",
+            "location": "GARE DE DOSSO • SANS ISSUE",
+            "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)"
+          },
+          "centerEyebrow": "LE PARADOXE",
+          "centerTitle": "SANS DERNIER MAILLON"
+        },
+        {
+          "type": "chess-board",
+          "durationInFrames": 265,
+          "wipe": "chess",
+          "whoosh": true,
+          "gridSize": 6,
+          "eyebrow": "DIAGONALE BLOQUÉE",
+          "title": "LE FOU QUI NE JOUE PAS",
+          "subtitle": "Un rail de 143 km sans raccordement au Bénin reste immobilisé sur l'échiquier, incapable d'ouvrir l'accès à la mer.",
+          "notationBadge": "1. Fc4 (IMPASSE)",
+          "highlightedSquares": [
+            { "square": "D5", "color": "gold", "label": "NIAMEY" },
+            { "square": "C4", "color": "gold", "label": "DOSSO" },
+            { "square": "B3", "color": "red", "label": "MANQUANT" },
+            { "square": "A2", "color": "blue", "label": "COTONOU" }
+          ],
+          "pieces": [
+            { "id": "rail_bishop", "piece": "bishop", "faction": "gold", "square": "D5", "label": "143 KM" },
+            { "id": "gap_pawn", "piece": "pawn", "faction": "red", "square": "B3", "label": "PARAKOU" },
+            { "id": "gap_wall", "piece": "pawn", "faction": "red", "square": "C3", "label": "CONCESSION" },
+            { "id": "port_rook", "piece": "rook", "faction": "blue", "square": "A2", "label": "COTONOU" }
+          ],
+          "moves": [
+            {
+              "pieceId": "rail_bishop",
+              "to": "C4",
+              "startFrame": 28,
+              "durationFrames": 26,
+              "notation": "1. Fc4 (IMPASSE)",
+              "checkSquare": "B3"
+            }
+          ],
+          "source": "Métaphore stratégique — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 362,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 120,
+          "shakeOnFrame": 120,
+          "src": "assets/ep02/photos/niamey_city.jpg",
+          "credit": "Roland Huziaker / Wikimedia (CC BY-SA 2.0)",
+          "location": "NIAMEY • JUILLET 2022",
+          "mode": "punch-out",
+          "darken": 0.4,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "JUILLET 2022 • BÉNIN & NIGER",
+            "bigText": "RÉSILIATION",
+            "subText": "7 ANS APRÈS LA PROMESSE DE 2 MDS €",
+            "accent": "red",
+            "position": "center",
+            "delay": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep03Ch6",
+      "number": "06",
+      "title": "COMBIEN ÇA A COÛTÉ",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "pawn",
+      "audioFile": "assets/ep03/audio/ch6.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1696,
+      "mood": "human",
+      "progressRange": [69, 82],
+      "scenes": [
+        {
+          "type": "cards",
+          "durationInFrames": 160,
+          "eyebrow": "AUCUN CHIFFRE GLOBAL OFFICIEL",
+          "title": "TROIS LECTURES DU COÛT",
+          "cards": [
+            { "badge": "01", "title": "LE TEMPS", "subtitle": "Une génération sans rail", "accent": "red", "delay": 55 },
+            { "badge": "02", "title": "LE LITIGE", "subtitle": "Procédures et indemnités", "accent": "gold", "delay": 80 },
+            { "badge": "03", "title": "LE CAPITAL", "subtitle": "Immobilisé sans rendement", "accent": "red", "delay": 105 }
+          ],
+          "source": "Analyse économique — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 375,
+          "wipe": "left",
+          "whoosh": true,
+          "eyebrow": "PREMIÈRE LECTURE • LE TEMPS",
+          "title": "23 ANS SANS LIAISON VERS NIAMEY",
+          "steps": [
+            { "date": "1999", "title": "PROTOCOLE AFRICARAIL", "delay": 15, "accent": "gold" },
+            { "date": "2016", "title": "143 KM ISOLÉS", "delay": 95, "accent": "gold" },
+            { "date": "2022", "title": "RÉSILIATION (23 ANS)", "delay": 175, "accent": "red" }
+          ],
+          "source": "Protocole de 1999 — Résiliation de juillet 2022"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 525,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 210,
+          "src": "assets/ep02/photos/peace_palace.jpg",
+          "credit": "Lybil BER / Wikimedia (CC BY-SA 4.0)",
+          "location": "ARBITRAGE & CONTENTIEUX INTERNATIONAL",
+          "mode": "punch-in",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "2E LECTURE • DEMANDE DE BOSIO (2021)",
+            "bigText": "180 M$",
+            "subText": "SA DEMANDE D'INDEMNITÉS (NON JUGÉE)",
+            "accent": "gold",
+            "position": "left",
+            "delay": 195
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 561,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep03/photos/dosso_rail.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "VOIE DOSSO–NIAMEY • NIGER",
+          "mode": "pan-fast-up",
+          "darken": 0.38,
+          "tint": "warm",
+          "callout": {
+            "eyebrow": "3E LECTURE • COÛT PUBLIC NON PUBLIÉ",
+            "bigText": "CAPITAL GELÉ",
+            "subText": "UN RAIL INACHEVÉ NE PRODUIT RIEN",
+            "accent": "red",
+            "position": "center",
+            "delay": 215
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep03Ch7",
+      "number": "07",
+      "title": "ET AUJOURD'HUI ?",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "rook",
+      "audioFile": "assets/ep03/audio/ch7.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1037,
+      "mood": "human",
+      "progressRange": [82, 91],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 545,
+          "src": "assets/ep03/photos/sitarail_train.jpg",
+          "credit": "J.W.H. van der Waal / Wikimedia (CC BY 2.5)",
+          "location": "BOBO-DIOULASSO • BURKINA FASO",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "tint": "warm",
+          "callout": {
+            "eyebrow": "NOVEMBRE 2025 • BURKINA FASO",
+            "bigText": "RELANCE",
+            "subText": "DE L'ÈRE COLONIALE À LA SOUVERAINETÉ",
+            "accent": "gold",
+            "position": "left",
+            "delay": 85
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 417,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep03/photos/niamey_rn1.jpg",
+          "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)",
+          "location": "RN1 • NIAMEY, NIGER",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "NIAMEY • RAILS RETIRÉS DE LA ROUTE",
+            "bigText": "OUVERTE",
+            "subText": "LA QUESTION FERROVIAIRE REVIENT",
+            "accent": "red",
+            "position": "right",
+            "delay": 75
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep03Ch8",
+      "number": "08",
+      "title": "CONCLUSION",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "king",
+      "audioFile": "assets/ep03/audio/ch8.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 1228,
+      "mood": "tension",
+      "progressRange": [91, 100],
+      "scenes": [
+        {
+          "type": "cards",
+          "durationInFrames": 535,
+          "eyebrow": "LA RÈGLE D'UN PAYS SANS MER",
+          "title": "TROIS LEVIERS STRATÉGIQUES",
+          "cards": [
+            { "badge": "01", "title": "LA CONCESSION", "subtitle": "Qui détient le droit d'exploiter", "accent": "gold", "delay": 215 },
+            { "badge": "02", "title": "LE TRACÉ", "subtitle": "Où le rail passe ou s'arrête", "accent": "gold", "delay": 280 },
+            { "badge": "03", "title": "LE CALENDRIER", "subtitle": "Ce qui se construit ou reste figé", "accent": "red", "delay": 345 }
+          ],
+          "source": "Synthèse de l'épisode — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "split",
+          "durationInFrames": 285,
+          "wipe": "chess",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep02/photos/paris_justice.jpg",
+            "location": "PARIS • PROCÈS DU 4 JUIN 2027",
+            "credit": "Benh LIEU SONG / Wikimedia (CC BY-SA 3.0)"
+          },
+          "right": {
+            "src": "assets/ep03/photos/niamey_dosso_rail_2.jpg",
+            "location": "NIGER • 143 KM INACHEVÉS",
+            "credit": "NigerTZai / Wikimedia (CC BY-SA 4.0)"
+          },
+          "centerEyebrow": "LE RAIL NE SE PLAIDE PAS",
+          "centerTitle": "CONSTRUIT OU INACHEVÉ"
+        },
+        {
+          "type": "globe-outro",
+          "durationInFrames": 333,
+          "wipe": "right",
+          "whoosh": true,
+          "focusCountryId": "562",
+          "focusPoint": [2.12, 13.51],
+          "highlightGoldIds": ["204", "854", "768"],
+          "highlightRedIds": ["250", "384"],
+          "startLon": -2,
+          "endLon": -16,
+          "lat": -12,
+          "outroAtFrame": 188,
+          "channelName": "LE GRAND ÉCHIQUIER AFRICAIN",
+          "slogan": "Qui tient la case clé ?",
+          "cta": "ABONNEZ-VOUS"
+        }
+      ]
+    }
+  ]
+}

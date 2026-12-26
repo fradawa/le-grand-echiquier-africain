@@ -1,0 +1,970 @@
+{
+  "episodeId": "Ep04",
+  "outputFilename": "rendus_finaux/04_TER_Dakar_Qui_Sont_Les_Beneficiaires.mp4",
+  "chapters": [
+    {
+      "id": "Ep04Ch1",
+      "number": "01",
+      "title": "L'ACCROCHE",
+      "isHookStart": true,
+      "chessMode": true,
+      "chessPiece": "pawn",
+      "audioFile": "assets/ep04/audio/ch1.wav",
+      "audioDelayFrames": 12,
+      "durationInFrames": 1665,
+      "mood": "tension",
+      "progressRange": [0, 8],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 200,
+          "stampSfxFrame": 22,
+          "shakeOnFrame": 22,
+          "src": "assets/ep04/photos/ter_gare_dakar.jpg",
+          "credit": "Zaizone / Wikimedia (CC BY-SA 4.0)",
+          "location": "GARE DE DAKAR • SÉNÉGAL",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "06H00 • DIAMNIADIO → DAKAR",
+            "bigText": "LE TER",
+            "subText": "UN BILLET À QUELQUES CENTAINES DE FRANCS",
+            "accent": "gold",
+            "position": "left",
+            "delay": 18
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 255,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 120,
+          "shakeOnFrame": 120,
+          "src": "assets/ep02/photos/paris_defense.jpg",
+          "credit": "Astra Morpheus / Wikimedia (CC BY-SA 3.0)",
+          "location": "LA DÉFENSE • PARIS, FRANCE",
+          "mode": "punch-out",
+          "darken": 0.4,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "TRÈS LOIN DE LÀ • CONTRATS SIGNÉS",
+            "bigText": "CENTAINES DE MDS",
+            "subText": "QUI EST LE PASSAGER PRINCIPAL ?",
+            "accent": "red",
+            "position": "left",
+            "delay": 115
+          }
+        },
+        {
+          "type": "hook-title",
+          "durationInFrames": 150,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep04/photos/ter_dakar.jpg",
+          "credit": "Pamgueye / Wikimedia (CC BY-SA 4.0)",
+          "location": "TRAIN EXPRESS RÉGIONAL • DAKAR",
+          "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • ÉPISODE 04",
+          "titleMain": "TER DE DAKAR : QUI SONT",
+          "titleGold": "LES BÉNÉFICIAIRES ?",
+          "darken": 0.42
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 450,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 165,
+          "src": "assets/ep04/photos/dakar_panorama.jpg",
+          "credit": "Initsogan / Wikimedia (CC BY-SA 3.0)",
+          "location": "DAKAR-PLATEAU • SÉNÉGAL",
+          "mode": "pan-fast-right",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "QUESTION D'UN ABONNÉ",
+            "bigText": "QUI PROFITE ?",
+            "subText": "AU SÉNÉGAL OU À L'ÉTRANGER ?",
+            "accent": "gold",
+            "position": "left",
+            "delay": 160
+          }
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 300,
+          "wipe": "right",
+          "whoosh": true,
+          "variant": "senegal-ter",
+          "startScale": 1.45,
+          "endScale": 2.15,
+          "startPanX": 270,
+          "endPanX": 330,
+          "startPanY": 130,
+          "endPanY": 160,
+          "callout": {
+            "eyebrow": "MÉTHODE DE L'ENQUÊTE",
+            "bigText": "LES CHIFFRES",
+            "subText": "GAINS LOCAUX vs FLUX ÉTRANGERS",
+            "accent": "gold",
+            "position": "left",
+            "delay": 45
+          },
+          "source": "Données officielles & audits TER Dakar"
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 310,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "eyebrow": "DANS CET ÉPISODE",
+          "title": "TROIS ÉTAPES POUR TRANCHER",
+          "cards": [
+            { "badge": "01", "title": "CE QUI RESTE", "subtitle": "Emplois, trajets & patrimoine", "accent": "gold", "delay": 10 },
+            { "badge": "02", "title": "CE QUI PART", "subtitle": "Contrats, prêts & exploitation", "accent": "gold", "delay": 45 },
+            { "badge": "03", "title": "AUDIT 2023", "subtitle": "Le chiffre qui change tout", "accent": "red", "delay": 110 }
+          ],
+          "source": "Structure de l'analyse — Le Grand Échiquier Africain"
+        }
+      ]
+    },
+    {
+      "id": "Ep04Ch2",
+      "number": "02",
+      "title": "CE QUE LE SÉNÉGAL GAGNE",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "rook",
+      "audioFile": "assets/ep04/audio/ch2.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 3002,
+      "mood": "human",
+      "progressRange": [8, 22],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 390,
+          "stampSfxFrame": 125,
+          "src": "assets/ep04/photos/ter_dakar.jpg",
+          "credit": "Pamgueye / Wikimedia (CC BY-SA 4.0)",
+          "location": "LIGNE TER DAKAR–DIAMNIADIO • SÉNÉGAL",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "UN TRAIN QUI ROULE",
+            "bigText": "DIZAINES DE M",
+            "subText": "VOYAGEURS CHAQUE ANNÉE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 120
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 330,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 30,
+          "src": "assets/ep04/photos/dakar_rue.jpg",
+          "credit": "August Dominus / Wikimedia (CC0)",
+          "location": "CIRCULATION URBAINE • DAKAR",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "ALTERNATIVE À LA ROUTE DE RUFISQUE",
+            "bigText": "500–1 500 F",
+            "subText": "PREMIER TRAIN ÉLECTRIFIÉ DU PAYS",
+            "accent": "gold",
+            "position": "right",
+            "delay": 25
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 390,
+          "wipe": "right",
+          "whoosh": true,
+          "title": "EMPLOIS D'EXPLOITATION",
+          "subtitle": "CHIFFRES AU LANCEMENT (~1 000 POSTES)",
+          "withAfricaMap": true,
+          "mapVariant": "senegal-ter",
+          "items": [
+            { "label": "SALARIÉS SÉNÉGALAIS (984 / ~1 000)", "value": 98, "color": "gold" },
+            { "label": "ENCADREMENT & AUTRES POSTES", "value": 2, "color": "muted" }
+          ],
+          "source": "SenePlus (acteurs, chiffres et dates du TER)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 420,
+          "wipe": "up",
+          "whoosh": true,
+          "stampSfxFrame": 85,
+          "src": "assets/ep04/photos/gare_dakar_soir.jpg",
+          "credit": "Zythème / Wikimedia (CC0)",
+          "location": "GARE DE DAKAR • PATRIMOINE PUBLIC",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "SOCIÉTÉ PUBLIQUE • SENTER",
+            "bigText": "100 % ÉTAT",
+            "subText": "RAMES, GARES & VOIES AU SÉNÉGAL",
+            "accent": "gold",
+            "position": "left",
+            "delay": 80
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 330,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "stampSfxFrame": 110,
+          "shakeOnFrame": 110,
+          "src": "assets/ep04/photos/sncf_regiolis.jpg",
+          "credit": "BB 22385 / Wikimedia (CC BY-SA 4.0)",
+          "location": "MATÉRIEL ALSTOM CORADIA • SNCF",
+          "mode": "punch-out",
+          "darken": 0.38,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "EXPLOITATION DU TER DE DAKAR",
+            "bigText": "SNCF",
+            "subText": "POURQUOI UNE ENTREPRISE FRANÇAISE ?",
+            "accent": "red",
+            "position": "left",
+            "delay": 105
+          }
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 600,
+          "wipe": "left",
+          "whoosh": true,
+          "eyebrow": "ACCORD SIGNÉ À PARIS",
+          "title": "CHOISI AVANT LA FIN DU CHANTIER",
+          "steps": [
+            { "date": "2017", "title": "ACCORD PARIS (SNCF/RATP)", "delay": 90, "accent": "gold" },
+            { "date": "5 ANS+", "title": "EXPLOITATION CONFIÉE", "delay": 230, "accent": "red" },
+            { "date": "2021", "title": "MISE EN SERVICE TER", "delay": 380, "accent": "gold" }
+          ],
+          "source": "Jeune Afrique (2017) ; FAAPA"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 467,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 95,
+          "src": "assets/ep04/photos/travaux_ter.jpg",
+          "credit": "mon.nini / Wikimedia (CC BY-SA 4.0)",
+          "location": "CHANTIER TER DAKAR–AIBD • 2018",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "FILIALE SNCF & RATP",
+            "bigText": "SYSTRA",
+            "subText": "CONSEILLE LE CHANTIER • PUIS FAIT ROULER",
+            "accent": "red",
+            "position": "left",
+            "delay": 90
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep04Ch3",
+      "number": "03",
+      "title": "CONTRATS & FLUX ÉTRANGERS",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "knight",
+      "audioFile": "assets/ep04/audio/ch3.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2991,
+      "mood": "tension",
+      "progressRange": [22, 36],
+      "scenes": [
+        {
+          "type": "bars",
+          "durationInFrames": 390,
+          "title": "CAPITAL DE LA SETER (2023)",
+          "subtitle": "SOCIÉTÉ D'EXPLOITATION DU TER",
+          "items": [
+            { "label": "GROUPE SNCF (OPÉRATEUR)", "value": 66, "color": "red" },
+            { "label": "ÉTAT SÉNÉGALAIS (DEPUIS 2023)", "value": 34, "color": "gold" }
+          ],
+          "source": "Le360 (accord d'exploitation 2023)"
+        },
+        {
+          "type": "chess-board",
+          "durationInFrames": 390,
+          "wipe": "chess",
+          "whoosh": true,
+          "gridSize": 6,
+          "eyebrow": "ARCHITECTURE DU CONTRAT",
+          "title": "LE RISQUE À SENS UNIQUE",
+          "subtitle": "L'exploitant reçoit un forfait garanti ; l'État encaisse les billets mais comble tout déficit.",
+          "notationBadge": "1. Tc4+ (FORFAIT)",
+          "highlightedSquares": [
+            { "square": "C5", "color": "gold", "label": "ÉTAT" },
+            { "square": "C4", "color": "red", "label": "DÉFICIT" },
+            { "square": "C2", "color": "red", "label": "SETER" }
+          ],
+          "pieces": [
+            { "id": "state_king", "piece": "king", "faction": "gold", "square": "C5", "label": "ÉTAT" },
+            { "id": "seter_queen", "piece": "queen", "faction": "red", "square": "C2", "label": "SETER" },
+            { "id": "forfait_rook", "piece": "rook", "faction": "red", "square": "C3", "label": "FORFAIT" },
+            { "id": "tickets_pawn", "piece": "pawn", "faction": "blue", "square": "B4", "label": "BILLETS" }
+          ],
+          "moves": [
+            {
+              "pieceId": "forfait_rook",
+              "to": "C4",
+              "startFrame": 150,
+              "durationFrames": 24,
+              "notation": "1. Tc4+ (ÉTAT COMBLE)",
+              "checkSquare": "C5"
+            }
+          ],
+          "source": "Le360 ; Seneweb (contrat SETER)"
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 570,
+          "wipe": "left",
+          "whoosh": true,
+          "title": "FRÉQUENTATION QUOTIDIENNE",
+          "subtitle": "PRÉVISION INITIALE vs PREMIER MOIS",
+          "maxValue": 120,
+          "unit": " K/J",
+          "prefix": "",
+          "items": [
+            { "label": "OBJECTIF PRÉVU (ÉQUILIBRE À 3 ANS)", "value": 115, "color": "gold" },
+            { "label": "PREMIER MOIS RÉEL (~50 000 / JOUR)", "value": 50, "color": "red" }
+          ],
+          "source": "Seneweb ; Le360 (1,7 M voyageurs le 1er mois)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 480,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 195,
+          "src": "assets/ep04/photos/gare_dakar_renovation.jpg",
+          "credit": "mon.nini / Wikimedia (CC BY-SA 4.0)",
+          "location": "CHANTIER GARE DE DAKAR • 2018",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "CHEFS DE FILE DU CHANTIER",
+            "bigText": "LOTS FRANÇAIS",
+            "subText": "EIFFAGE • ENGIE • THALES • ALSTOM",
+            "accent": "red",
+            "position": "left",
+            "delay": 190
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 480,
+          "wipe": "left",
+          "whoosh": true,
+          "title": "GROUPEMENT POSE DE LA VOIE",
+          "subtitle": "GÉNIE CIVIL PHASE 1 (PLUSIEURS CENTAINES M€)",
+          "items": [
+            { "label": "EIFFAGE (FRANCE — CHEF DE FILE)", "value": 45, "color": "red" },
+            { "label": "YAPI MERKEZI (TURQUIE) & CSE (SÉNÉGAL)", "value": 55, "color": "gold" }
+          ],
+          "source": "Le Griot ; Railway Gazette ; Le Moci"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 606,
+          "wipe": "up",
+          "whoosh": true,
+          "stampSfxFrame": 165,
+          "shakeOnFrame": 165,
+          "src": "assets/ep04/photos/bercy_finances.jpg",
+          "credit": "Dinkum / Wikimedia (CC0)",
+          "location": "MINISTÈRE DES FINANCES • PARIS (BERCY)",
+          "mode": "punch-out",
+          "darken": 0.38,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "PRÊTS POUR LE MATÉRIEL ROULANT",
+            "bigText": "195 M€",
+            "subText": "TRÉSOR FRANÇAIS + AFD • CAPITAL & INTÉRÊTS",
+            "accent": "red",
+            "position": "left",
+            "delay": 160
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep04Ch4",
+      "number": "04",
+      "title": "CE QUI PART, CE QUI RESTE",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "bishop",
+      "audioFile": "assets/ep04/audio/ch4.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2940,
+      "mood": "tension",
+      "progressRange": [36, 51],
+      "scenes": [
+        {
+          "type": "world-map",
+          "durationInFrames": 570,
+          "chessGrid": true,
+          "highlightGold": ["686"],
+          "highlightBlue": ["250"],
+          "arcs": [
+            { "from": [2.35, 48.85], "to": [-17.44, 14.69], "color": "red", "curve": -55 }
+          ],
+          "markers": [
+            { "coords": [2.35, 48.85], "label": "PARIS (PRÊTS & GROUPES)", "color": "blue" },
+            { "coords": [-17.44, 14.69], "label": "DAKAR (TER)", "color": "gold", "piece": "rook" }
+          ],
+          "callout": {
+            "eyebrow": "FINANCEMENT + INDUSTRIELS",
+            "bigText": "MÊME PAQUET",
+            "subText": "PRÊT ACCORDÉ AVEC ALSTOM & EIFFAGE",
+            "accent": "red",
+            "position": "left",
+            "delay": 185
+          },
+          "source": "Jeune Afrique ; Impact.sn"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 450,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 180,
+          "src": "assets/ep02/photos/paris_justice.jpg",
+          "credit": "Benh LIEU SONG / Wikimedia (CC BY-SA 3.0)",
+          "location": "PARIS • DÉBAT POLITIQUE",
+          "mode": "punch-in",
+          "darken": 0.4,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "POINT DE VUE MILITANT • SURVIE",
+            "bigText": "MULTINATIONALES",
+            "subText": "POSITION POLITIQUE • FAITS VÉRIFIABLES",
+            "accent": "red",
+            "position": "left",
+            "delay": 175
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 420,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 150,
+          "src": "assets/ep04/photos/ter_gare_lancement.jpg",
+          "credit": "Seydina Aba Gueye (VOA) / Wikimedia (Public domain)",
+          "location": "TER EN GARE DE DAKAR",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "CONTRAT SETER 2023 (3 ANS)",
+            "bigText": "~120 MDS F",
+            "subText": "< 30 MDS/AN PAYÉS PAR L'ÉTAT SÉNÉGALAIS",
+            "accent": "red",
+            "position": "left",
+            "delay": 145
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 570,
+          "wipe": "up",
+          "whoosh": true,
+          "eyebrow": "RETOMBÉES DANS LE PAYS",
+          "title": "CE QUI RESTE AU SÉNÉGAL",
+          "cards": [
+            { "badge": "8 500", "title": "TRAVAILLEURS", "subtitle": "Sénégalais sur le chantier", "accent": "gold", "delay": 120 },
+            { "badge": "341", "title": "ENTREPRISES", "subtitle": "Prestataires locaux (2023)", "accent": "gold", "delay": 240 },
+            { "badge": "7,5 MDS", "title": "FRANCS CFA", "subtitle": "Versés dans l'économie locale", "accent": "gold", "delay": 360 }
+          ],
+          "source": "Financial Afrik ; Le360 (DG de la SENTER)"
+        },
+        {
+          "type": "split",
+          "durationInFrames": 435,
+          "wipe": "chess",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep02/photos/paris_defense.jpg",
+            "location": "GROUPES ÉTRANGERS • VALEUR EXPORTÉE",
+            "credit": "Astra Morpheus / Wikimedia (CC BY-SA 3.0)"
+          },
+          "right": {
+            "src": "assets/ep04/photos/ter_gare_dakar.jpg",
+            "location": "SÉNÉGAL • INFRASTRUCTURE SUR PLACE",
+            "credit": "Zaizone / Wikimedia (CC BY-SA 4.0)"
+          },
+          "centerEyebrow": "NI TOTALEMENT VRAI • NI TOTALEMENT FAUX",
+          "centerTitle": "ENTRE LES DEUX"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 420,
+          "wipe": "left",
+          "whoosh": true,
+          "riserBefore": true,
+          "stampSfxFrame": 120,
+          "src": "assets/ep04/photos/dakar_palais.jpg",
+          "credit": "Bess Sadler / Wikimedia (CC BY 2.0)",
+          "location": "PALAIS PRÉSIDENTIEL • DAKAR",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "LA QUESTION DÉCISIVE",
+            "bigText": "SE REMBOURSER",
+            "subText": "LA PROMESSE FACE AU CHIFFRE DE 2023",
+            "accent": "gold",
+            "position": "left",
+            "delay": 115
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep04Ch5",
+      "number": "05",
+      "title": "LE PIÈGE DE LA DETTE",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "queen",
+      "audioFile": "assets/ep04/audio/ch5.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2609,
+      "mood": "tension",
+      "progressRange": [51, 64],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 540,
+          "stampSfxFrame": 290,
+          "shakeOnFrame": 290,
+          "src": "assets/ep04/photos/travaux_ter.jpg",
+          "credit": "mon.nini / Wikimedia (CC BY-SA 4.0)",
+          "location": "CONSTRUCTION DU TER • FINANCEMENT À CRÉDIT",
+          "mode": "punch-in",
+          "darken": 0.38,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "LA RÈGLE DU CRÉDIT",
+            "bigText": "PLEIN OU VIDE",
+            "subText": "L'EMPRUNT SE REMBOURSE TOUJOURS",
+            "accent": "red",
+            "position": "left",
+            "delay": 285
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 690,
+          "wipe": "left",
+          "whoosh": true,
+          "title": "FACTURE PHASE 1 (DAKAR–DIAMNIADIO)",
+          "subtitle": "ANNONCÉ HORS TAXES vs COÛT TOTAL PUBLIÉ",
+          "maxValue": 850,
+          "unit": " MD",
+          "prefix": "",
+          "items": [
+            { "label": "ANNONCÉ AU DÉPART (HORS TAXES)", "value": 568, "color": "gold" },
+            { "label": "COÛT TOTAL DONNÉ PAR LA BOAD", "value": 784, "color": "red" }
+          ],
+          "source": "L'Essentiel ; BOAD (fiche projet TER)"
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 450,
+          "wipe": "right",
+          "whoosh": true,
+          "eyebrow": "PHASE 2 • DIAMNIADIO – AIBD",
+          "title": "GLISSEMENT DU BUDGET",
+          "steps": [
+            { "date": "208 MD", "title": "ANNONCÉ AU LANCEMENT", "delay": 95, "accent": "gold" },
+            { "date": "276 MD", "title": "BUDGET RÉVISÉ", "delay": 195, "accent": "gold" },
+            { "date": "300+ MD", "title": "INAUGURATION SEPT. 2026", "delay": 280, "accent": "red" }
+          ],
+          "source": "Kumba Media ; Pi Business Info ; Le Soleil"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 330,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep04/photos/ter_aerogare_aibd.jpg",
+          "credit": "Zaizone / Wikimedia (CC BY-SA 4.0)",
+          "location": "AÉROGARE BLAISE DIAGNE • SÉBIKOTANE / DIASS",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "AJOUTS DE L'ÉTAT (APIX)",
+            "bigText": "GARE AIBD",
+            "subText": "+ NOUVELLE GARE À SÉBIKOTANE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 45
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 524,
+          "wipe": "up",
+          "whoosh": true,
+          "stampSfxFrame": 220,
+          "shakeOnFrame": 220,
+          "src": "assets/ep04/photos/aibd_aeroport.jpg",
+          "credit": "Benj90 / Wikimedia (CC BY-SA 4.0)",
+          "location": "AÉROPORT BLAISE-DIAGNE • 1 AN DE RETARD",
+          "mode": "punch-out",
+          "darken": 0.42,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "AOÛT 2025 → SEPT. 2026",
+            "bigText": "TENSIONS DE CASH",
+            "subText": "SUSPENSION DE CERTAINS PAIEMENTS",
+            "accent": "red",
+            "position": "center",
+            "delay": 215
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep04Ch6",
+      "number": "06",
+      "title": "LE CHIFFRE DE 2023",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "king",
+      "audioFile": "assets/ep04/audio/ch6.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 3138,
+      "mood": "tension",
+      "progressRange": [64, 79],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 600,
+          "stampSfxFrame": 165,
+          "shakeOnFrame": 165,
+          "src": "assets/ep04/photos/imf_hq.jpg",
+          "credit": "International Monetary Fund / Wikimedia (Public domain)",
+          "location": "FONDS MONÉTAIRE INTERNATIONAL • DETTE SÉNÉGAL",
+          "mode": "punch-in",
+          "darken": 0.4,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "ESTIMATIONS FMI • DETTES NON DÉCLARÉES",
+            "bigText": "~130 % PIB",
+            "subText": "PREMIÈRE RÉUNION CRÉANCIERS EN OCTOBRE",
+            "accent": "red",
+            "position": "left",
+            "delay": 160
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 600,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 220,
+          "src": "assets/ep04/photos/diamniadio_arena.jpg",
+          "credit": "Isabelle Lemelin / Wikimedia (CC BY-SA 4.0)",
+          "location": "PÔLE URBAIN DE DIAMNIADIO • SÉNÉGAL",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "PART DU TER NON ÉTABLIE",
+            "bigText": "UN SCHÉMA",
+            "subText": "PROJETS GÉANTS À CRÉDIT • COÛTS EN HAUSSE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 215
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 420,
+          "wipe": "right",
+          "whoosh": true,
+          "riserBefore": true,
+          "stampSfxFrame": 210,
+          "src": "assets/ep04/photos/ter_dakar.jpg",
+          "credit": "Pamgueye / Wikimedia (CC BY-SA 4.0)",
+          "location": "5 ANS D'EXPLOITATION • RAPPORT D'AUDIT",
+          "mode": "punch-in",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "LE PARI FACE AUX COMPTES",
+            "bigText": "CHIFFRES AUDITÉS",
+            "subText": "VOYONS CE QU'ILS DISENT",
+            "accent": "red",
+            "position": "center",
+            "delay": 205
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 450,
+          "wipe": "chess",
+          "whoosh": true,
+          "stampSfxFrame": 225,
+          "shakeOnFrame": 225,
+          "src": "assets/ep04/photos/ter_gare_dakar.jpg",
+          "credit": "Zaizone / Wikimedia (CC BY-SA 4.0)",
+          "location": "BILLETTERIE TER • AUDIT 2023",
+          "mode": "punch-in",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "AUDIT 2023 • VENTES DE BILLETS",
+            "bigText": "17,25 MDS F",
+            "subText": "CE QUE LES PASSAGERS ONT PAYÉ",
+            "accent": "gold",
+            "position": "left",
+            "delay": 220
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 570,
+          "wipe": "left",
+          "whoosh": true,
+          "title": "COMPTES D'EXPLOITATION 2023",
+          "subtitle": "AUDIT RÉVÉLÉ PAR LA PRESSE SÉNÉGALAISE",
+          "maxValue": 40,
+          "unit": " MD",
+          "prefix": "",
+          "decimals": 2,
+          "items": [
+            { "label": "FACTURATION SETER (EXPLOITANT)", "value": 32.19, "color": "red" },
+            { "label": "CHARGES DIRECTES (ÉLEC., ASSUR., GEND.)", "value": 4.97, "color": "red" },
+            { "label": "VENTES DE BILLETS (RECETTES)", "value": 17.25, "color": "gold" }
+          ],
+          "source": "Rapport d'audit 2023 (via Senego)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 423,
+          "wipe": "up",
+          "whoosh": true,
+          "stampSfxFrame": 60,
+          "shakeOnFrame": 60,
+          "src": "assets/ep04/photos/autoroute_a1_dakar.jpg",
+          "credit": "XDurang / Wikimedia (CC BY-SA 4.0)",
+          "location": "AXE DAKAR–DIAMNIADIO • COÛT QUOTIDIEN",
+          "mode": "punch-out",
+          "darken": 0.42,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "> 37 MDS DÉPENSES vs 17,25 MDS RECETTES",
+            "bigText": "< LA MOITIÉ",
+            "subText": "HORS REMBOURSEMENT DES PRÊTS DE CONSTRUCTION",
+            "accent": "red",
+            "position": "center",
+            "delay": 55
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep04Ch7",
+      "number": "07",
+      "title": "LE VERDICT",
+      "isHookStart": false,
+      "chessMode": true,
+      "chessPiece": "king",
+      "audioFile": "assets/ep04/audio/ch7.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 4273,
+      "mood": "human",
+      "progressRange": [79, 100],
+      "scenes": [
+        {
+          "type": "cards",
+          "durationInFrames": 540,
+          "eyebrow": "COMBLER LE DÉFICIT 2023",
+          "title": "QUI PAIE LA DIFFÉRENCE ?",
+          "cards": [
+            { "badge": "28 MDS", "title": "SUBVENTION ÉTAT", "subtitle": "Engagement public sur le déficit", "accent": "gold", "delay": 65 },
+            { "badge": "~19 MDS", "title": "LIGNE DE CRÉDIT", "subtitle": "Société Générale Sénégal", "accent": "red", "delay": 185 },
+            { "badge": "EMPRUNT", "title": "POUR ROULER", "subtitle": "Une part du déficit à crédit", "accent": "red", "delay": 340 }
+          ],
+          "source": "SenePlus (audit 2023 — 18,72 Md crédit SGS)"
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 480,
+          "wipe": "left",
+          "whoosh": true,
+          "title": "PAR TRAJET (ORDRE DE GRANDEUR 2023)",
+          "subtitle": "SUR LA BASE DE 41 MILLIONS DE VOYAGES",
+          "maxValue": 1000,
+          "unit": " F",
+          "prefix": "~",
+          "items": [
+            { "label": "RECETTE MOYENNE PAR TRAJET", "value": 420, "color": "gold" },
+            { "label": "COÛT D'EXPLOITATION PAR TRAJET", "value": 900, "color": "red" }
+          ],
+          "source": "Calcul indicatif sur 41 M voyages (Le360 / audit 2023)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 240,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 165,
+          "shakeOnFrame": 165,
+          "src": "assets/ep04/photos/gare_dakar_soir.jpg",
+          "credit": "Zythème / Wikimedia (CC0)",
+          "location": "GARE DE DAKAR • PROMESSE INITIALE",
+          "mode": "punch-out",
+          "darken": 0.4,
+          "tint": "red",
+          "callout": {
+            "eyebrow": "OBJECTIF : 115 000 / JOUR • ÉQUILIBRE À 3 ANS",
+            "bigText": "ON N'Y EST PAS",
+            "subText": "CHAQUE VOYAGEUR COÛTE PLUS QU'IL NE RAPPORTE",
+            "accent": "red",
+            "position": "center",
+            "delay": 160
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 540,
+          "wipe": "chess",
+          "whoosh": true,
+          "eyebrow": "REVENONS À LA QUESTION DE L'ABONNÉ",
+          "title": "LES VRAIS BÉNÉFICIAIRES",
+          "cards": [
+            { "badge": "01", "title": "LES USAGERS", "subtitle": "Temps gagné • Prix subventionné", "accent": "gold", "delay": 95 },
+            { "badge": "02", "title": "GROUPES ÉTRANGERS", "subtitle": "Contrats payés hors rentabilité", "accent": "red", "delay": 245 },
+            { "badge": "03", "title": "ÉTAT SÉNÉGALAIS", "subtitle": "Propriétaire • Porte déficit & dette", "accent": "gold", "delay": 450 }
+          ],
+          "source": "Synthèse de l'épisode — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "chess-board",
+          "durationInFrames": 450,
+          "wipe": "left",
+          "whoosh": true,
+          "gridSize": 6,
+          "eyebrow": "ASYMÉTRIE DE L'ÉCHIQUIER",
+          "title": "GAINS ASSURÉS vs RISQUE PORTÉ",
+          "subtitle": "Ni pillage, ni cadeau : des revenus contractuels garantis d'un côté, le déficit et la dette de l'autre.",
+          "notationBadge": "1. Td4+ (RISQUE)",
+          "highlightedSquares": [
+            { "square": "D5", "color": "gold", "label": "SÉNÉGAL" },
+            { "square": "D4", "color": "red", "label": "DÉFICIT" },
+            { "square": "B2", "color": "red", "label": "CONTRATS" }
+          ],
+          "pieces": [
+            { "id": "state_king", "piece": "king", "faction": "gold", "square": "D5", "label": "SÉNÉGAL" },
+            { "id": "foreign_queen", "piece": "queen", "faction": "red", "square": "B2", "label": "CONTRATS" },
+            { "id": "debt_rook", "piece": "rook", "faction": "red", "square": "D2", "label": "DETTE" },
+            { "id": "users_knight", "piece": "knight", "faction": "blue", "square": "B5", "label": "USAGERS" }
+          ],
+          "moves": [
+            {
+              "pieceId": "debt_rook",
+              "to": "D4",
+              "startFrame": 90,
+              "durationFrames": 24,
+              "notation": "1. Td4+ (RISQUE PUBLIC)",
+              "checkSquare": "D5"
+            }
+          ],
+          "source": "Analyse stratégique — Le Grand Échiquier Africain"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 570,
+          "wipe": "right",
+          "whoosh": true,
+          "stampSfxFrame": 210,
+          "src": "assets/ep04/photos/sncf_regiolis.jpg",
+          "credit": "BB 22385 / Wikimedia (CC BY-SA 4.0)",
+          "location": "MODÈLE DE TRANSPORT PUBLIC",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "LES 2 VRAIES QUESTIONS",
+            "bigText": "LE CONTRAT",
+            "subText": "PRIX JUSTIFIÉ ? NÉGOCIATION ÉQUILIBRÉE ?",
+            "accent": "gold",
+            "position": "left",
+            "delay": 205
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 630,
+          "wipe": "left",
+          "whoosh": true,
+          "stampSfxFrame": 240,
+          "src": "assets/ep04/photos/ter_dakar.jpg",
+          "credit": "Pamgueye / Wikimedia (CC BY-SA 4.0)",
+          "location": "TER DE DAKAR • PARTAGE DU RISQUE",
+          "mode": "pan-fast-right",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "UNE AUTRE CONSTRUCTION POSSIBLE",
+            "bigText": "INCITER AU TRAFIC",
+            "subText": "EXPLOITANT PAYÉ EN PARTIE SELON LES PASSAGERS",
+            "accent": "gold",
+            "position": "right",
+            "delay": 235
+          }
+        },
+        {
+          "type": "split",
+          "durationInFrames": 330,
+          "wipe": "up",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep04/photos/marche_rufisque.jpg",
+            "location": "MARCHÉ DE RUFISQUE • 06H00",
+            "credit": "Habobe2020 / Wikimedia (CC BY-SA 4.0)"
+          },
+          "right": {
+            "src": "assets/ep04/photos/ter_gare_dakar.jpg",
+            "location": "TER DAKAR • FACTURE PUBLIQUE",
+            "credit": "Zaizone / Wikimedia (CC BY-SA 4.0)"
+          },
+          "centerEyebrow": "ELLE GAGNE DU TEMPS • D'AUTRES SONT PAYÉS",
+          "centerTitle": "LE PAYS PAIE LE RESTE"
+        },
+        {
+          "type": "globe-outro",
+          "durationInFrames": 418,
+          "wipe": "right",
+          "whoosh": true,
+          "focusCountryId": "686",
+          "focusPoint": [-17.44, 14.69],
+          "highlightGoldIds": ["466", "478", "270", "324", "624"],
+          "highlightRedIds": ["250"],
+          "startLon": 20,
+          "endLon": 12,
+          "lat": -14,
+          "outroAtFrame": 175,
+          "channelName": "LE GRAND ÉCHIQUIER AFRICAIN",
+          "slogan": "Qui tient la case clé ?",
+          "cta": "ABONNEZ-VOUS"
+        }
+      ]
+    }
+  ]
+}

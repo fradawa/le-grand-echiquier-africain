@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Remotion render caches & temp files
+.render_cache_*/
+.render_patch_*/
+*.log
+
+# Final renders and thumbnails (not pushed to GitHub)
+rendus_finaux/
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.env
+.env.*

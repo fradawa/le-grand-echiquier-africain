@@ -1,0 +1,53 @@
+{
+  "episodeId": "Ep02",
+  "outputFilename": "rendus_finaux/02_Titre_Episode.mp4",
+  "chapters": [
+    {
+      "id": "Ep02Ch1",
+      "number": "01",
+      "title": "LE COUP DE THÉÂTRE",
+      "isHookStart": true,
+      "audioFile": "assets/ep02/audio/ch1.wav",
+      "audioDelayFrames": 12,
+      "durationInFrames": 900,
+      "mood": "tension",
+      "progressRange": [0, 15],
+      "scenes": [
+        {
+          "type": "hook-title",
+          "durationInFrames": 150,
+          "src": "assets/ep01/photos/kamoto_mine.jpg",
+          "credit": "Martin Tuchscherer / Wikimedia (CC BY-SA 3.0)",
+          "location": "AFRIQUE CENTRALE",
+          "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • ÉPISODE 02",
+          "titleMain": "TITRE DE",
+          "titleGold": "L’ÉPISODE"
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 300,
+          "wipe": "left",
+          "whoosh": true,
+          "source": "Source officielle (2026)",
+          "callout": {
+            "eyebrow": "POINT CLÉ",
+            "bigText": "CHIFFRE",
+            "subText": "CONTEXTE COURT",
+            "accent": "gold",
+            "position": "left"
+          }
+        },
+        {
+          "type": "globe-outro",
+          "durationInFrames": 450,
+          "wipe": "right",
+          "whoosh": true,
+          "highlightChina": true,
+          "highlightUSA": true,
+          "outroAtFrame": 240,
+          "cta": "ABONNEZ-VOUS"
+        }
+      ]
+    }
+  ]
+}
