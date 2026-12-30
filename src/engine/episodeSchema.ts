@@ -137,6 +137,46 @@ export type SceneSpec =
       source: string;
     }
   | {
+      type: 'document-highlight';
+      durationInFrames: number;
+      wipe?: WipeDir;
+      whoosh?: boolean;
+      stampSfxFrame?: number;
+      backdropSrc?: string;
+      docHeader: string;
+      docRef?: string;
+      docDate?: string;
+      lines: Array<{
+        text: string;
+        highlight?: boolean;
+        highlightColor?: 'gold' | 'red';
+        highlightDelay?: number;
+      }>;
+      stampText?: string;
+      stampDelay?: number;
+      stampColor?: 'red' | 'gold';
+      callout?: CalloutSpec;
+      source: string;
+    }
+  | {
+      type: 'big-number';
+      durationInFrames: number;
+      wipe?: WipeDir;
+      whoosh?: boolean;
+      riserBefore?: boolean;
+      stampSfxFrame?: number;
+      backdropSrc?: string;
+      eyebrow: string;
+      value: number;
+      prefix?: string;
+      suffix?: string;
+      decimals?: number;
+      label: string;
+      subLabel?: string;
+      accent?: 'gold' | 'red';
+      source: string;
+    }
+  | {
       type: 'globe-outro';
       durationInFrames: number;
       wipe?: WipeDir;

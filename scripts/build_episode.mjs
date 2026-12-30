@@ -43,15 +43,18 @@ console.log(`\n=== 2. Rendu résumable des ${config.chapters.length} chapitres =
 const chapterFiles = [];
 const chapterDurations = [];
 
+const crf = process.env.CRF || '21';
+const concurrency = process.env.CONCURRENCY || '2';
+
 for (const ch of config.chapters) {
   const outMp4 = path.join(cacheDir, `${ch.id}.mp4`);
   const expectedSec = ch.durationInFrames / 30;
   if (isVideoValid(outMp4, expectedSec)) {
     console.log(`✔ Déjà rendu et valide, ignoré : ${ch.id}`);
   } else {
-    console.log(`▶ Rendu ${ch.id} (${ch.durationInFrames} frames)...`);
+    console.log(`▶ Rendu ${ch.id} (${ch.durationInFrames} frames, crf=${crf}, concurrency=${concurrency})...`);
     run(
-      `npx remotion render "${bundleDir}" ${ch.id} "${outMp4}" --concurrency=2 --image-format=jpeg --crf=18`
+      `npx remotion render "${bundleDir}" ${ch.id} "${outMp4}" --concurrency=${concurrency} --image-format=jpeg --crf=${crf}`
     );
   }
   const actualDur = parseFloat(

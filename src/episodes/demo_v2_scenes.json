@@ -1,0 +1,67 @@
+{
+  "episodeId": "DemoV2",
+  "outputFilename": "rendus_finaux/DEMO_V2_Nouvelles_Scenes.mp4",
+  "chapters": [
+    {
+      "id": "DemoV2Ch1",
+      "number": "01",
+      "title": "DÉMO SCÈNES V2",
+      "isHookStart": true,
+      "chessMode": true,
+      "audioFile": "assets/ep05/audio/ch1.wav",
+      "audioDelayFrames": 12,
+      "durationInFrames": 420,
+      "mood": "tension",
+      "progressRange": [0, 100],
+      "scenes": [
+        {
+          "type": "document-highlight",
+          "durationInFrames": 210,
+          "wipe": "left",
+          "whoosh": true,
+          "backdropSrc": "assets/ep05/photos/nairobi_sgr_terminus.jpg",
+          "docRef": "EXEMPLE DE MISE EN PAGE • FICHE SYNTHÈSE",
+          "docHeader": "CONTRAT DE GARANTIE SGR — EXIM BANK",
+          "docDate": "2014–2025",
+          "lines": [
+            {
+              "text": "Toutes les recettes issues de la billetterie et du fret de la ligne Mombasa–Nairobi sont versées sur un compte séquestre dédié."
+            },
+            {
+              "text": "Le compte de garantie est co-géré avec la banque prêteuse : aucun retrait souverain n’est autorisé sans validation prioritaire du remboursement.",
+              "highlight": true,
+              "highlightColor": "gold",
+              "highlightDelay": 20
+            },
+            {
+              "text": "En cas de déficit d’exploitation, l’État kényan comble la différence sur son budget général et la fiscalité intérieure.",
+              "highlight": true,
+              "highlightColor": "red",
+              "highlightDelay": 42
+            }
+          ],
+          "stampText": "BLOQUÉ",
+          "stampDelay": 62,
+          "stampColor": "red",
+          "source": "Business Radar • Kenya Railways / China Exim Bank"
+        },
+        {
+          "type": "big-number",
+          "durationInFrames": 210,
+          "wipe": "up",
+          "whoosh": true,
+          "riserBefore": true,
+          "backdropSrc": "assets/ep01/photos/beijing_skyline.jpg",
+          "eyebrow": "EN ATTENTE SUR LE COMPTE SÉQUESTRE",
+          "value": 340,
+          "prefix": "~",
+          "suffix": " M$",
+          "label": "IMMOBILISÉS EN GARANTIE FINANCIÈRE",
+          "subLabel": "Environ 44 milliards de shillings kényans bloqués",
+          "accent": "red",
+          "source": "Business Radar • Kenya Railways / China Exim Bank"
+        }
+      ]
+    }
+  ]
+}

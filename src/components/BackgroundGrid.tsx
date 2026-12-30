@@ -17,17 +17,19 @@ export const BackgroundGrid: React.FC<{ chessMode?: boolean }> = ({ chessMode = 
         zIndex: 0,
       }}
     >
-      {/* Grille géométrique subtile */}
+      {/* Halo atmosphérique profond */}
       <div
         style={{
           position: 'absolute',
           inset: '-60px',
           backgroundImage: `
-            radial-gradient(circle at 50% 45%, rgba(212, 175, 55, 0.08) 0%, transparent 65%),
-            linear-gradient(to right, rgba(212, 175, 55, 0.04) 1px, transparent 1px),
-            linear-gradient(to bottom, rgba(212, 175, 55, 0.04) 1px, transparent 1px)
+            radial-gradient(ellipse 68% 58% at 50% 42%, rgba(28, 62, 110, 0.42) 0%, rgba(10, 26, 52, 0.22) 48%, transparent 78%),
+            radial-gradient(circle at 22% 72%, rgba(212, 175, 55, 0.11) 0%, transparent 45%),
+            radial-gradient(circle at 78% 28%, rgba(178, 34, 34, 0.08) 0%, transparent 42%),
+            linear-gradient(to right, rgba(212, 175, 55, 0.045) 1px, transparent 1px),
+            linear-gradient(to bottom, rgba(212, 175, 55, 0.045) 1px, transparent 1px)
           `,
-          backgroundSize: '100% 100%, 64px 64px, 64px 64px',
+          backgroundSize: '100% 100%, 100% 100%, 100% 100%, 64px 64px, 64px 64px',
           transform: `translateY(${drift}px)`,
         }}
       />
