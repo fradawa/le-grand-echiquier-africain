@@ -58,7 +58,7 @@ jobs:
       - name: Rendre et mixer l'épisode
         env:
           CRF: ${{ inputs.crf }}
-          CONCURRENCY: '4'
+          CONCURRENCY: '2'
           EPISODE_CONFIG: ${{ inputs.episode_config }}
         run: node scripts/build_episode.mjs "$EPISODE_CONFIG"
 
