@@ -1,50 +1,126 @@
 {
-  "episodeId": "Ep02",
-  "outputFilename": "rendus_finaux/02_Titre_Episode.mp4",
+  "episodeId": "EpXX",
+  "outputFilename": "rendus_finaux/XX_Titre_Episode.mp4",
   "chapters": [
     {
-      "id": "Ep02Ch1",
+      "id": "EpXXCh1",
       "number": "01",
       "title": "LE COUP DE THÉÂTRE",
       "isHookStart": true,
-      "audioFile": "assets/ep02/audio/ch1.wav",
+      "chessMode": true,
+      "audioFile": "assets/epXX/audio/ch1.wav",
       "audioDelayFrames": 12,
-      "durationInFrames": 900,
+      "durationInFrames": 1350,
       "mood": "tension",
       "progressRange": [0, 15],
       "scenes": [
         {
+          "type": "video",
+          "durationInFrames": 150,
+          "whoosh": true,
+          "src": "assets/epXX/video/hook_broll.mp4",
+          "credit": "Auteur / Pexels (libre de droits)",
+          "location": "LIEU DU HOOK",
+          "startFrom": 0,
+          "playbackRate": 1,
+          "volume": 0,
+          "darken": 0.22,
+          "tint": "navy"
+        },
+        {
           "type": "hook-title",
           "durationInFrames": 150,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
           "src": "assets/ep01/photos/kamoto_mine.jpg",
           "credit": "Martin Tuchscherer / Wikimedia (CC BY-SA 3.0)",
           "location": "AFRIQUE CENTRALE",
-          "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • ÉPISODE 02",
+          "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • ÉPISODE XX",
           "titleMain": "TITRE DE",
           "titleGold": "L’ÉPISODE"
         },
         {
-          "type": "africa-map",
-          "durationInFrames": 300,
+          "type": "photo",
+          "durationInFrames": 180,
           "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep01/photos/kamoto_mine.jpg",
+          "credit": "Martin Tuchscherer / Wikimedia (CC BY-SA 3.0)",
+          "location": "EXEMPLE PHOTO SANS BOÎTE",
+          "mode": "pan-fast-right",
+          "darken": 0.18
+        },
+        {
+          "type": "africa-map",
+          "durationInFrames": 240,
+          "wipe": "right",
           "whoosh": true,
           "source": "Source officielle (2026)",
           "callout": {
             "eyebrow": "POINT CLÉ",
             "bigText": "CHIFFRE",
-            "subText": "CONTEXTE COURT",
+            "subText": "VARIER LEFT / RIGHT / CENTER",
             "accent": "gold",
-            "position": "left"
+            "position": "right"
           }
         },
         {
+          "type": "document-highlight",
+          "durationInFrames": 210,
+          "wipe": "left",
+          "whoosh": true,
+          "backdropSrc": "assets/ep01/photos/kamoto_mine.jpg",
+          "docRef": "PIÈCE DU DOSSIER • EXTRAIT",
+          "docHeader": "TITRE DU DOCUMENT SOURCÉ",
+          "docDate": "2026",
+          "lines": [
+            {
+              "text": "Phrase de contexte neutre issue d’un rapport officiel ou d’un article vérifié."
+            },
+            {
+              "text": "Passage clé mis en avant par le surligneur doré.",
+              "highlight": true,
+              "highlightColor": "gold",
+              "highlightDelay": 20
+            },
+            {
+              "text": "Point critique mis en avant par le surligneur rouge.",
+              "highlight": true,
+              "highlightColor": "red",
+              "highlightDelay": 42
+            }
+          ],
+          "stampText": "BLOQUÉ",
+          "stampDelay": 62,
+          "stampColor": "red",
+          "source": "Source officielle (2026)"
+        },
+        {
+          "type": "big-number",
+          "durationInFrames": 180,
+          "wipe": "up",
+          "whoosh": true,
+          "riserBefore": true,
+          "backdropSrc": "assets/ep01/photos/kamoto_mine.jpg",
+          "eyebrow": "CHIFFRE CHOC PLEIN ÉCRAN",
+          "value": 340,
+          "prefix": "~",
+          "suffix": " M$",
+          "decimals": 0,
+          "label": "TITRE DU CHIFFRE",
+          "subLabel": "Contexte court et vérifié",
+          "accent": "red",
+          "source": "Source officielle (2026)"
+        },
+        {
           "type": "globe-outro",
-          "durationInFrames": 450,
+          "durationInFrames": 240,
           "wipe": "right",
           "whoosh": true,
           "highlightChina": true,
           "highlightUSA": true,
-          "outroAtFrame": 240,
+          "outroAtFrame": 90,
           "cta": "ABONNEZ-VOUS"
         }
       ]
