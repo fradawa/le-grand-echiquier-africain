@@ -43,6 +43,7 @@
 * **Faire respirer l'image** : laissez environ **1 photo sur 3 sans boîte ni texte** (juste la photo et son crédit).
 * **Limiter les plans trop longs** : au-delà de 8–10 s sur une même idée, découpez en 2 scènes distinctes (ex. `photo` 5 s → `big-number` 5 s).
 * **Éviter la signature « AI slop »** : privilégiez des photos/vidéos réelles créditées, des extraits sourcés et une voix off naturelle avec respirations (gardez des miniatures sobres et lisibles, sans excès de lueurs synthétiques).
+* **Pas de fluo ni de dégradés de couleur** *(miniatures & visuels)* : préférez des **aplats francs et mats** (bleu nuit uni, blanc cassé, or mat, rouge sobre) et des séparateurs unis, sans effets néon/glow ni dégradés multicolores ou bicolores (ex. pas de barre dégradée or→rouge).
 
 ---
 
