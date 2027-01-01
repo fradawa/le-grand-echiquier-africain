@@ -44,6 +44,26 @@ export type SceneSpec =
       callout?: CalloutSpec;
     }
   | {
+      type: 'video';
+      durationInFrames: number;
+      wipe?: WipeDir;
+      whoosh?: boolean;
+      riserBefore?: boolean;
+      stampSfxFrame?: number;
+      shakeOnFrame?: number;
+      src: string;
+      credit: string;
+      location?: string;
+      startFrom?: number;
+      playbackRate?: number;
+      volume?: number;
+      objectPosition?: string;
+      scale?: number;
+      darken?: number;
+      tint?: 'navy' | 'red' | 'warm';
+      callout?: CalloutSpec;
+    }
+  | {
       type: 'split';
       durationInFrames: number;
       wipe?: WipeDir;

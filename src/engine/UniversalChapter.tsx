@@ -1,5 +1,5 @@
 import React from 'react';
-import { Audio, Easing, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { Audio, Easing, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { evolvePath, getLength, getPointAtLength } from '@remotion/paths';
 import { geoNaturalEarth1, geoPath, geoGraticule10 } from 'd3-geo';
 import { feature } from 'topojson-client';
@@ -199,23 +199,6 @@ const LargePunchPhoto: React.FC<{
     easing: Easing.inOut(Easing.sin),
   });
 
-  // Cut-in dynamique sur les plans longs (> 7s) pour casser l'effet image fixe
-  const hasMidPunch = durationInFrames >= 210;
-  const midCutFrame = Math.floor(durationInFrames * 0.52);
-  const midPunch = hasMidPunch
-    ? interpolate(frame, [midCutFrame, midCutFrame + 22], [0, 0.08], {
-        extrapolateLeft: 'clamp',
-        extrapolateRight: 'clamp',
-        easing: Easing.out(Easing.cubic),
-      })
-    : 0;
-  const midPulse = hasMidPunch
-    ? interpolate(frame, [midCutFrame, midCutFrame + 5, midCutFrame + 16], [0, 0.09, 0], {
-        extrapolateLeft: 'clamp',
-        extrapolateRight: 'clamp',
-      })
-    : 0;
-
   let scale = 1.05;
   let tx = 0;
   let ty = 0;
@@ -225,8 +208,6 @@ const LargePunchPhoto: React.FC<{
   else if (mode === 'pan-fast-right') { scale = 1.16; tx = interpolate(p, [0, 1], [-52, 52]); }
   else if (mode === 'pan-fast-up') { scale = 1.18; ty = interpolate(p, [0, 1], [48, -48]); }
   else if (mode === 'crop-detail') scale = interpolate(p, [0, 1], [1.3, 1.46]);
-
-  scale += midPunch;
 
   let shakeX = 0;
   let shakeY = 0;
@@ -279,13 +260,13 @@ const LargePunchPhoto: React.FC<{
           background: 'radial-gradient(ellipse at center, transparent 52%, rgba(3, 8, 18, 0.62) 100%)',
         }}
       />
-      {(flashOpacity > 0 || midPulse > 0) && (
+      {flashOpacity > 0 && (
         <div
           style={{
             position: 'absolute',
             inset: 0,
             backgroundColor: '#FFF8E0',
-            opacity: Math.max(flashOpacity, midPulse),
+            opacity: flashOpacity,
             pointerEvents: 'none',
           }}
         />
@@ -1215,6 +1196,116 @@ const BigNumberScene: React.FC<{
   );
 };
 
+// Scène B-roll vidéo (OffthreadVideo synchronisé image par image, muet par défaut)
+const BrollVideoScene: React.FC<{ spec: Extract<SceneSpec, { type: 'video' }> }> = ({ spec }) => {
+  const frame = useCurrentFrame();
+  const calloutPosition = spec.callout?.position ?? (spec.callout ? 'left' : undefined);
+  const darken = spec.darken ?? 0.22;
+  const effectiveDarken = Math.min(darken * 0.5, 0.22);
+  const tint = spec.tint ?? 'navy';
+  const baseScale = spec.scale ?? 1.0;
+
+  let shakeX = 0;
+  let shakeY = 0;
+  if (spec.shakeOnFrame !== undefined && frame >= spec.shakeOnFrame && frame < spec.shakeOnFrame + 12) {
+    const decay = 1 - (frame - spec.shakeOnFrame) / 12;
+    shakeX = Math.sin(frame * 2.9) * 12 * decay;
+    shakeY = Math.cos(frame * 3.3) * 9 * decay;
+  }
+
+  const flashOpacity = interpolate(frame, [0, 5], [0.22, 0], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' });
+
+  const directionalScrim =
+    calloutPosition === 'left'
+      ? 'linear-gradient(95deg, rgba(4, 12, 24, 0.82) 0%, rgba(4, 12, 24, 0.42) 42%, rgba(4, 12, 24, 0.08) 72%, rgba(4, 12, 24, 0.24) 100%)'
+      : calloutPosition === 'right'
+      ? 'linear-gradient(265deg, rgba(4, 12, 24, 0.82) 0%, rgba(4, 12, 24, 0.42) 42%, rgba(4, 12, 24, 0.08) 72%, rgba(4, 12, 24, 0.24) 100%)'
+      : calloutPosition === 'center'
+      ? 'radial-gradient(ellipse at center, rgba(4, 12, 24, 0.58) 0%, rgba(4, 12, 24, 0.24) 60%, rgba(4, 12, 24, 0.65) 100%)'
+      : 'linear-gradient(180deg, rgba(4, 12, 24, 0.14) 0%, transparent 45%, rgba(4, 12, 24, 0.55) 100%)';
+
+  const tintGradient =
+    tint === 'red'
+      ? 'radial-gradient(ellipse at 78% 28%, rgba(196, 36, 36, 0.34) 0%, rgba(10, 14, 24, 0.12) 60%, rgba(4, 10, 20, 0.42) 100%)'
+      : tint === 'warm'
+      ? 'radial-gradient(ellipse at 25% 22%, rgba(212, 175, 55, 0.24) 0%, transparent 62%)'
+      : 'radial-gradient(ellipse at 72% 20%, rgba(212, 175, 55, 0.14) 0%, rgba(7, 22, 44, 0.12) 65%)';
+
+  return (
+    <div style={{ position: 'absolute', inset: 0, overflow: 'hidden', backgroundColor: THEME.colors.bgDark }}>
+      <OffthreadVideo
+        src={staticFile(spec.src)}
+        startFrom={spec.startFrom ?? 0}
+        playbackRate={spec.playbackRate ?? 1}
+        volume={spec.volume ?? 0}
+        muted={(spec.volume ?? 0) === 0}
+        style={{
+          width: '100%',
+          height: '100%',
+          objectFit: 'cover',
+          objectPosition: spec.objectPosition ?? '50% 50%',
+          transform: `translate(${shakeX}px, ${shakeY}px) scale(${baseScale})`,
+          filter: 'contrast(1.1) saturate(1.08) brightness(1.02)',
+        }}
+      />
+      <div style={{ position: 'absolute', inset: 0, background: tintGradient }} />
+      <div style={{ position: 'absolute', inset: 0, backgroundColor: `rgba(6, 16, 32, ${effectiveDarken})` }} />
+      <div style={{ position: 'absolute', inset: 0, background: directionalScrim }} />
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          background: 'radial-gradient(ellipse at center, transparent 52%, rgba(3, 8, 18, 0.62) 100%)',
+        }}
+      />
+      {flashOpacity > 0 && (
+        <div
+          style={{
+            position: 'absolute',
+            inset: 0,
+            backgroundColor: '#FFF8E0',
+            opacity: flashOpacity,
+            pointerEvents: 'none',
+          }}
+        />
+      )}
+
+      <CalloutBox spec={spec.callout} />
+
+      <div
+        style={{
+          position: 'absolute',
+          bottom: 34,
+          left: 48,
+          display: 'inline-flex',
+          alignItems: 'center',
+          gap: 10,
+          padding: '7px 16px',
+          backgroundColor: 'rgba(6, 16, 32, 0.8)',
+          borderLeft: `4px solid ${THEME.colors.gold}`,
+          borderRadius: '0 4px 4px 0',
+          fontFamily: THEME.fonts.body,
+          fontSize: 15,
+          letterSpacing: 1.1,
+          color: THEME.colors.whiteOff,
+          boxShadow: '0 8px 24px rgba(0,0,0,0.45)',
+          zIndex: 22,
+        }}
+      >
+        <span style={{ color: THEME.colors.gold, fontWeight: 800 }}>VIDÉO</span>
+        {spec.location && (
+          <>
+            <span style={{ opacity: 0.45 }}>•</span>
+            <span style={{ fontWeight: 700 }}>{spec.location}</span>
+          </>
+        )}
+        <span style={{ opacity: 0.45 }}>—</span>
+        <span style={{ color: THEME.colors.whiteOff, opacity: 0.82 }}>{spec.credit}</span>
+      </div>
+    </div>
+  );
+};
+
 const SceneRenderer: React.FC<{ spec: SceneSpec; backdropSrc?: string }> = ({ spec, backdropSrc }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
@@ -1299,6 +1390,8 @@ const SceneRenderer: React.FC<{ spec: SceneSpec; backdropSrc?: string }> = ({ sp
             <CalloutBox spec={spec.callout} />
           </LargePunchPhoto>
         );
+      case 'video':
+        return <BrollVideoScene spec={spec} />;
       case 'split': {
         const p = spring({ frame: frame - 18, fps, config: { damping: 12, stiffness: 205 } });
         return (
