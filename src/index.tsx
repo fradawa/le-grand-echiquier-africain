@@ -24,6 +24,7 @@ import { DYNAMIC_EPISODES } from './engine/episodesRegistry';
 import { UniversalChapter } from './engine/UniversalChapter';
 import { ThumbnailEp03V1, ThumbnailEp03V2 } from './components/doc/ThumbnailEp03';
 import { ThumbnailEp04V1, ThumbnailEp04V2 } from './components/doc/ThumbnailEp04';
+import { ThumbnailEp06A, ThumbnailEp06B, ThumbnailEp06C } from './components/doc/ThumbnailEp06';
 
 export const RemotionRoot: React.FC = () => {
   return (
@@ -77,6 +78,11 @@ export const RemotionRoot: React.FC = () => {
       {/* Miniatures YouTube Épisode 04 */}
       <Composition id="Ep04ThumbV1" component={ThumbnailEp04V1} durationInFrames={1} fps={30} width={1280} height={720} />
       <Composition id="Ep04ThumbV2" component={ThumbnailEp04V2} durationInFrames={1} fps={30} width={1280} height={720} />
+
+      {/* Miniatures YouTube Épisode 06 */}
+      <Composition id="Ep06ThumbA" component={ThumbnailEp06A} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="Ep06ThumbB" component={ThumbnailEp06B} durationInFrames={1} fps={30} width={1280} height={720} />
+      <Composition id="Ep06ThumbC" component={ThumbnailEp06C} durationInFrames={1} fps={30} width={1280} height={720} />
     </>
   );
 };
