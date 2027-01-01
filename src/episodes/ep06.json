@@ -1,0 +1,1243 @@
+{
+  "episodeId": "Ep06",
+  "outputFilename": "rendus_finaux/06_Senegal_FMI_313_Milliards_Qui_Paie_La_Facture.mp4",
+  "chapters": [
+    {
+      "id": "Ep06Ch1",
+      "number": "01",
+      "title": "313 MILLIARDS",
+      "isHookStart": true,
+      "chessMode": true,
+      "chessPiece": "pawn",
+      "audioFile": "assets/ep06/audio/ch1.wav",
+      "audioDelayFrames": 12,
+      "durationInFrames": 1070,
+      "mood": "tension",
+      "progressRange": [0, 8],
+      "scenes": [
+        {
+          "type": "big-number",
+          "durationInFrames": 151,
+          "riserBefore": false,
+          "backdropSrc": "assets/ep06/photos/power_lines_sunset.jpg",
+          "eyebrow": "SUBVENTIONS ÉNERGÉTIQUES • 2027",
+          "value": 313,
+          "prefix": "-",
+          "suffix": " Mds",
+          "decimals": 0,
+          "label": "DE FRANCS CFA EN MOINS",
+          "subLabel": "De 790 Mds en 2026 à 477 Mds prévus en 2027",
+          "accent": "red",
+          "source": "Rapport FMI n° 26/331 (déc. 2026)"
+        },
+        {
+          "type": "split",
+          "durationInFrames": 133,
+          "wipe": "left",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep06/photos/hopital_principal.jpg",
+            "location": "SANTÉ 2027 • 246,7 Mds",
+            "credit": "Benj90 / Wikimedia (CC BY-SA 4.0)"
+          },
+          "right": {
+            "src": "assets/ep06/photos/power_lines_sunset.jpg",
+            "location": "BAISSE ÉNERGIE • -313 Mds",
+            "credit": "Kkiefuik / Wikimedia (CC BY 4.0)"
+          },
+          "centerEyebrow": "ORDRE DE GRANDEUR",
+          "centerTitle": "PLUS QUE LA SANTÉ"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 61,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep04/photos/dakar_rue.jpg",
+          "credit": "August Dominus / Wikimedia (CC0)",
+          "location": "DAKAR • SÉNÉGAL",
+          "mode": "punch-in",
+          "darken": 0.24
+        },
+        {
+          "type": "hook-title",
+          "durationInFrames": 192,
+          "wipe": "chess",
+          "whoosh": true,
+          "riserBefore": true,
+          "src": "assets/ep04/photos/dakar_panorama.jpg",
+          "credit": "Initsogan / Wikimedia (CC BY-SA 3.0)",
+          "location": "DAKAR-PLATEAU • SÉNÉGAL",
+          "eyebrow": "LE GRAND ÉCHIQUIER AFRICAIN • ÉPISODE 06",
+          "titleMain": "SÉNÉGAL & FMI :",
+          "titleGold": "QUI PAIE LA FACTURE ?",
+          "darken": 0.44
+        },
+        {
+          "type": "world-map",
+          "durationInFrames": 161,
+          "wipe": "up",
+          "whoosh": true,
+          "highlightGold": ["686"],
+          "highlightRed": ["840"],
+          "chessGrid": true,
+          "arcs": [
+            { "from": [-77.04, 38.9], "to": [-17.44, 14.69], "color": "gold", "curve": -65 }
+          ],
+          "markers": [
+            { "coords": [-77.04, 38.9], "label": "FMI (WASHINGTON)", "color": "red", "piece": "queen" },
+            { "coords": [-17.44, 14.69], "label": "DAKAR", "color": "gold", "piece": "king" }
+          ],
+          "callout": {
+            "eyebrow": "21 DÉCEMBRE 2026",
+            "bigText": "~2 Md$",
+            "subText": "FACILITÉ ÉLARGIE DE CRÉDIT (36 MOIS)",
+            "accent": "gold",
+            "position": "right",
+            "delay": 24
+          },
+          "source": "FMI • Rapport n° 26/331 (décembre 2026)"
+        },
+        {
+          "type": "split",
+          "durationInFrames": 146,
+          "wipe": "left",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep06/photos/diomaye_faye.jpg",
+            "location": "DIOMAYE FAYE • DÉFEND",
+            "credit": "Dario Pignatelli / EU (Attribution)"
+          },
+          "right": {
+            "src": "assets/ep06/photos/ousmane_sonko.jpg",
+            "location": "OUSMANE SONKO • CRITIQUE",
+            "credit": "Bossphotographe / Wikimedia (CC BY-SA 4.0)"
+          },
+          "centerEyebrow": "SOMMET DE L'ÉTAT",
+          "centerTitle": "DEUX LIGNES"
+        },
+        {
+          "type": "chess-board",
+          "durationInFrames": 226,
+          "wipe": "chess",
+          "whoosh": true,
+          "gridSize": 6,
+          "eyebrow": "OUVERTURE DE LA PARTIE",
+          "title": "LE PREMIER COUP : LA DETTE CACHÉE",
+          "subtitle": "Un écart comptable qui rebat toutes les cartes budgétaires",
+          "notationBadge": "1. d4 ?",
+          "pieces": [
+            { "id": "sn", "piece": "king", "faction": "gold", "square": "B2", "label": "DAKAR" },
+            { "id": "debt", "piece": "rook", "faction": "red", "square": "D5", "label": "DETTE" },
+            { "id": "imf", "piece": "queen", "faction": "blue", "square": "E4", "label": "FMI" }
+          ],
+          "moves": [
+            { "pieceId": "debt", "to": "D2", "startFrame": 60, "durationFrames": 24, "notation": "Td2+", "checkSquare": "B2" }
+          ],
+          "highlightedSquares": [
+            { "square": "B2", "color": "gold" },
+            { "square": "D2", "color": "red", "label": "AUDIT" }
+          ],
+          "source": "Le Grand Échiquier Africain • Rapport FMI 26/331"
+        }
+      ]
+    },
+    {
+      "id": "Ep06Ch2",
+      "number": "02",
+      "title": "LA DETTE CACHÉE",
+      "chessMode": true,
+      "chessPiece": "rook",
+      "audioFile": "assets/ep06/audio/ch2.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2155,
+      "mood": "tension",
+      "progressRange": [8, 22],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 210,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep06/photos/diomaye_faye.jpg",
+          "credit": "Dario Pignatelli / European Union (Attribution)",
+          "location": "PRÉSIDENCE DU SÉNÉGAL • 2024",
+          "mode": "punch-in",
+          "objectPosition": "50% 12%",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "AUDIT DES FINANCES PUBLIQUES",
+            "bigText": "2019–2023",
+            "subText": "EXAMEN ORDONNÉ DÈS 2024",
+            "accent": "gold",
+            "position": "right",
+            "delay": 26
+          }
+        },
+        {
+          "type": "document-highlight",
+          "durationInFrames": 218,
+          "wipe": "up",
+          "whoosh": true,
+          "backdropSrc": "assets/ep06/photos/assemblee_nationale.jpg",
+          "docRef": "CONSTAT D'AUDIT • FMI 26/331",
+          "docHeader": "COMPTES PUBLICS 2019–2023",
+          "docDate": "2024–2026",
+          "lines": [
+            { "text": "Examen exhaustif des emprunts et engagements de l'État." },
+            { "text": "Des emprunts absents des documents budgétaires officiels.", "highlight": true, "highlightColor": "red", "highlightDelay": 26 },
+            { "text": "Absence d'une image fiable de la dette réelle.", "highlight": true, "highlightColor": "gold", "highlightDelay": 58 }
+          ],
+          "stampText": "SOUS-DÉCLARÉ",
+          "stampDelay": 92,
+          "stampColor": "red",
+          "source": "Rapport FMI n° 26/331 (déc. 2026)"
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 215,
+          "wipe": "right",
+          "whoosh": true,
+          "title": "DETTE PUBLIQUE FIN 2023",
+          "subtitle": "En pourcentage du PIB — avant et après révision comptable",
+          "maxValue": 120,
+          "unit": " %",
+          "decimals": 1,
+          "items": [
+            { "label": "Dette affichée (fin 2023)", "value": 71.5, "color": "blue" },
+            { "label": "Après révision (audits)", "value": 105.4, "color": "red" }
+          ],
+          "source": "Rapport FMI n° 26/331 (2026)"
+        },
+        {
+          "type": "big-number",
+          "durationInFrames": 245,
+          "wipe": "up",
+          "whoosh": true,
+          "riserBefore": true,
+          "backdropSrc": "assets/ep04/photos/dakar_palais.jpg",
+          "eyebrow": "ÉCART MOYEN • 2019–2023",
+          "value": 8,
+          "prefix": "+",
+          "suffix": " pts",
+          "decimals": 0,
+          "label": "DE PIB SUR LES DÉFICITS ANNUELS",
+          "subLabel": "Des niveaux réels bien supérieurs aux déclarations",
+          "accent": "red",
+          "source": "Estimations FMI • Rapport n° 26/331"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 228,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep04/photos/imf_hq.jpg",
+          "credit": "IMF / Wikimedia (Public domain)",
+          "location": "SIÈGE DU FMI • WASHINGTON",
+          "mode": "punch-out",
+          "darken": 0.25
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 224,
+          "wipe": "chess",
+          "whoosh": true,
+          "eyebrow": "CONSÉQUENCES IMMÉDIATES",
+          "title": "PERTE DE CONFIANCE DES MARCHÉS",
+          "cards": [
+            { "badge": "01", "title": "NOTE ABAISSÉE", "subtitle": "Dégradations en série par les agences", "accent": "red", "delay": 18 },
+            { "badge": "02", "title": "ACCÈS FERMÉ", "subtitle": "Financements internationaux classiques coupés", "accent": "red", "delay": 58 },
+            { "badge": "03", "title": "REPLI RÉGIONAL", "subtitle": "Taux plus élevés et échéances plus courtes", "accent": "gold", "delay": 98 }
+          ],
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 143,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep06/photos/billet_bceao.jpg",
+          "credit": "Zenman / Wikimedia (CC BY-SA 3.0)",
+          "location": "MARCHÉ RÉGIONAL • ZONE UEMOA",
+          "mode": "punch-in",
+          "darken": 0.38,
+          "callout": {
+            "eyebrow": "TRÉSORERIE SOUS TENSION",
+            "bigText": "FACTURES IMPAYÉES",
+            "subText": "REMBOURSEMENTS + SUBVENTIONS ÉNERGIE",
+            "accent": "red",
+            "position": "left",
+            "delay": 20
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 188,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep06/photos/fpso_sunset.jpg",
+          "credit": "Ptérodactyl Ivo / Wikimedia (CC BY 2.0)",
+          "location": "HYDROCARBURES OFFSHORE • ILLUSTRATION",
+          "mode": "punch-in",
+          "darken": 0.22
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 162,
+          "wipe": "left",
+          "whoosh": true,
+          "title": "CROISSANCE DU PIB EN 2025",
+          "subtitle": "Un rebond tiré presque uniquement par le pétrole et le gaz",
+          "maxValue": 8,
+          "unit": " %",
+          "decimals": 1,
+          "items": [
+            { "label": "PIB total (2025)", "value": 6.5, "color": "gold" },
+            { "label": "Hors pétrole et gaz", "value": 2.4, "color": "red" }
+          ],
+          "source": "Rapport FMI n° 26/331 (2026)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 247,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep05/photos/dakar_port.jpg",
+          "credit": "Babacar Dioum / Wikimedia (CC BY-SA 4.0)",
+          "location": "PORT AUTONOME DE DAKAR • SÉNÉGAL",
+          "mode": "punch-out",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "ÉCONOMIE RÉELLE",
+            "bigText": "2,4 %",
+            "subText": "LES HYDROCARBURES NE SUFFISENT PAS ENCORE",
+            "accent": "gold",
+            "position": "center",
+            "delay": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep06Ch3",
+      "number": "03",
+      "title": "DEUX MILLIARDS EN ÉTAPES",
+      "chessMode": true,
+      "chessPiece": "knight",
+      "audioFile": "assets/ep06/audio/ch3.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2430,
+      "mood": "tension",
+      "progressRange": [22, 38],
+      "scenes": [
+        {
+          "type": "timeline",
+          "durationInFrames": 292,
+          "wipe": "left",
+          "whoosh": true,
+          "eyebrow": "NÉGOCIATIONS • 2026",
+          "title": "COMMENT L'ACCORD A ÉTÉ VALIDÉ",
+          "steps": [
+            { "date": "1ER SEPT. 2026", "title": "Accord au niveau des services", "delay": 22, "accent": "gold" },
+            { "date": "21 DÉC. 2026", "title": "Approbation du Conseil d'administration", "delay": 100, "accent": "gold" },
+            { "date": "36 MOIS", "title": "Facilité élargie de crédit (FEC)", "delay": 180, "accent": "red" }
+          ],
+          "source": "FMI • Communiqué officiel (21 déc. 2026)"
+        },
+        {
+          "type": "big-number",
+          "durationInFrames": 202,
+          "wipe": "up",
+          "whoosh": true,
+          "riserBefore": true,
+          "backdropSrc": "assets/ep04/photos/imf_hq.jpg",
+          "eyebrow": "ENVELOPPE TOTALE • 475 % DU QUOTA",
+          "value": 1537.1,
+          "suffix": " M DTS",
+          "decimals": 1,
+          "label": "SOIT ENVIRON 2 MILLIARDS DE DOLLARS",
+          "subLabel": "Droits de tirage spéciaux du FMI",
+          "accent": "gold",
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 198,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep04/photos/imf_hq.jpg",
+          "credit": "IMF / Wikimedia (Public domain)",
+          "location": "WASHINGTON • SIÈGE DU FMI",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "PRÊT CONCESSIONNEL",
+            "bigText": "36 MOIS",
+            "subText": "CONDITIONS AVANTAGEUSES CONTRE RÉFORMES",
+            "accent": "gold",
+            "position": "right",
+            "delay": 24
+          }
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 227,
+          "wipe": "left",
+          "whoosh": true,
+          "title": "DÉCAISSEMENT EN PLUSIEURS TRANCHES",
+          "subtitle": "En millions de dollars (estimation indicative)",
+          "maxValue": 2000,
+          "unit": " M$",
+          "decimals": 1,
+          "items": [
+            { "label": "1re tranche (immédiate)", "value": 365.6, "color": "gold" },
+            { "label": "Solde sous conditions", "value": 1634.4, "color": "blue" }
+          ],
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 206,
+          "wipe": "up",
+          "whoosh": true,
+          "eyebrow": "CONTRÔLE SEMESTRIEL",
+          "title": "SIX ÉVALUATIONS POUR DÉBLOQUER LA SUITE",
+          "steps": [
+            { "date": "JUIN 2027", "title": "1re évaluation semestrielle", "delay": 18, "accent": "gold" },
+            { "date": "2028", "title": "Revues intermédiaires", "delay": 78, "accent": "gold" },
+            { "date": "NOV. 2029", "title": "6e et dernière évaluation", "delay": 138, "accent": "red" }
+          ],
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "world-map",
+          "durationInFrames": 221,
+          "wipe": "right",
+          "whoosh": true,
+          "highlightGold": ["686"],
+          "highlightRed": ["840"],
+          "chessGrid": true,
+          "arcs": [
+            { "from": [-77.04, 38.9], "to": [-17.44, 14.69], "color": "red", "curve": -75 }
+          ],
+          "markers": [
+            { "coords": [-77.04, 38.9], "label": "FMI", "color": "red", "piece": "rook" },
+            { "coords": [-17.44, 14.69], "label": "BCEAO → TRÉSOR", "color": "gold", "piece": "knight" }
+          ],
+          "callout": {
+            "eyebrow": "CIRCUIT DES FONDS",
+            "bigText": "BCEAO → ÉTAT",
+            "subText": "TRANSIT PAR LA BANQUE CENTRALE",
+            "accent": "gold",
+            "position": "left",
+            "delay": 24
+          },
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 168,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep06/photos/g20_ministers.jpg",
+          "credit": "Casa Rosada / Wikimedia (CC BY 2.5 ar)",
+          "location": "G20 • FINANCES (ARCHIVE 2018)",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "DEUX LEVIERS DISTINCTS",
+            "bigText": "LIQUIDITÉS + DETTE",
+            "subText": "TRAITEMENT EXTÉRIEUR DANS LE CADRE DU G20",
+            "accent": "red",
+            "position": "right",
+            "delay": 22
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 170,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep06/photos/billet_bceao.jpg",
+          "credit": "Zenman / Wikimedia (CC BY-SA 3.0)",
+          "location": "FRANC CFA • ZONE UEMOA",
+          "mode": "punch-out",
+          "darken": 0.25
+        },
+        {
+          "type": "document-highlight",
+          "durationInFrames": 292,
+          "wipe": "right",
+          "whoosh": true,
+          "backdropSrc": "assets/ep04/photos/imf_hq.jpg",
+          "docRef": "DÉCISION DU CONSEIL • PASSÉ",
+          "docHeader": "DÉROGATIONS & DONNÉES INEXACTES",
+          "docDate": "21 DÉC. 2026",
+          "lines": [
+            { "text": "Concerne uniquement les anciens programmes du Fonds." },
+            { "text": "Dérogations accordées après les mesures correctives depuis 2024.", "highlight": true, "highlightColor": "gold", "highlightDelay": 32 },
+            { "text": "Appréciation positive retirée et violation constatée.", "highlight": true, "highlightColor": "red", "highlightDelay": 82 }
+          ],
+          "stampText": "DONNÉES INEXACTES",
+          "stampDelay": 130,
+          "stampColor": "red",
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 379,
+          "wipe": "chess",
+          "whoosh": true,
+          "eyebrow": "PORTÉE DE LA DÉCISION",
+          "title": "CE QUE LA DÉROGATION NE FAIT PAS",
+          "cards": [
+            { "badge": "01", "title": "PAS UN BLANC-SEING", "subtitle": "Ne dispense pas du nouveau programme", "accent": "gold", "delay": 22 },
+            { "badge": "02", "title": "PAS DE SANCTION EN PLUS", "subtitle": "Aucune mesure supplémentaire exigée", "accent": "gold", "delay": 95 },
+            { "badge": "03", "title": "GRAVITÉ INTACTE", "subtitle": "Les faits passés ne sont pas effacés", "accent": "red", "delay": 170 }
+          ],
+          "source": "Rapport FMI n° 26/331"
+        }
+      ]
+    },
+    {
+      "id": "Ep06Ch4",
+      "number": "04",
+      "title": "LES CONDITIONNALITÉS",
+      "chessMode": true,
+      "chessPiece": "bishop",
+      "audioFile": "assets/ep06/audio/ch4.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2910,
+      "mood": "tension",
+      "progressRange": [38, 56],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 145,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep06/photos/assemblee_nationale_2.jpg",
+          "credit": "HaguardDuNord / Wikimedia (CC BY-SA 3.0)",
+          "location": "ASSEMBLÉE NATIONALE • DAKAR",
+          "mode": "punch-in",
+          "darken": 0.24
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 241,
+          "wipe": "chess",
+          "whoosh": true,
+          "eyebrow": "CŒUR DE L'ACCORD",
+          "title": "QUATRE NIVEAUX D'ENGAGEMENTS",
+          "cards": [
+            { "badge": "01", "title": "ACTIONS PRÉALABLES", "subtitle": "À remplir avant le vote", "accent": "gold", "delay": 16 },
+            { "badge": "02", "title": "CRITÈRES CHIFFRÉS", "subtitle": "Les plus contraignants", "accent": "red", "delay": 62 },
+            { "badge": "03", "title": "OBJECTIFS INDICATIFS", "subtitle": "Signaux de suivi", "accent": "gold", "delay": 108 },
+            { "badge": "04", "title": "REPÈRES STRUCTURELS", "subtitle": "Réformes datées", "accent": "gold", "delay": 154 }
+          ],
+          "source": "Rapport FMI n° 26/331 • Tableaux 1 & 2"
+        },
+        {
+          "type": "document-highlight",
+          "durationInFrames": 341,
+          "wipe": "up",
+          "whoosh": true,
+          "backdropSrc": "assets/ep06/photos/assemblee_nationale.jpg",
+          "docRef": "AVANT LE 21 DÉCEMBRE 2026",
+          "docHeader": "ACTIONS PRÉALABLES EXIGÉES",
+          "docDate": "TABLEAU 2",
+          "lines": [
+            { "text": "Budget rectificatif 2026 adopté.", "highlight": true, "highlightColor": "gold", "highlightDelay": 22 },
+            { "text": "Interdiction des lettres de confort.", "highlight": true, "highlightColor": "red", "highlightDelay": 78 },
+            { "text": "Suppression de certains transferts hors personnalité juridique.", "highlight": true, "highlightColor": "gold", "highlightDelay": 135 },
+            { "text": "Soumission d'un budget 2027 conforme au programme." }
+          ],
+          "stampText": "PRÉREQUIS",
+          "stampDelay": 195,
+          "stampColor": "gold",
+          "source": "Rapport FMI n° 26/331 • Tableau 2"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 156,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep04/photos/dakar_palais.jpg",
+          "credit": "Bess Sadler / Wikimedia (CC BY 2.0)",
+          "location": "PALAIS PRÉSIDENTIEL • DAKAR",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "LOI DE FINANCES 2027",
+            "bigText": "CONFORME",
+            "subText": "SOUMIS AU PARLEMENT SELON L'ACCORD",
+            "accent": "gold",
+            "position": "left",
+            "delay": 24
+          }
+        },
+        {
+          "type": "chess-board",
+          "durationInFrames": 337,
+          "wipe": "chess",
+          "whoosh": true,
+          "gridSize": 6,
+          "eyebrow": "CRITÈRES DE RÉALISATION",
+          "title": "LES LIGNES ROUGES DU PROGRAMME",
+          "subtitle": "Seuils quantitatifs contraignants à chaque revue",
+          "notationBadge": "2. Fd4",
+          "pieces": [
+            { "id": "solde", "piece": "king", "faction": "gold", "square": "B3", "label": "PLANCHER" },
+            { "id": "dette", "piece": "rook", "faction": "red", "square": "E5", "label": "PLAFOND" },
+            { "id": "arr", "piece": "pawn", "faction": "blue", "square": "D2", "label": "0 ARRIÉRÉ" }
+          ],
+          "moves": [
+            { "pieceId": "dette", "to": "E3", "startFrame": 90, "durationFrames": 26, "notation": "Te3" }
+          ],
+          "highlightedSquares": [
+            { "square": "B3", "color": "gold", "label": "SOLDE" },
+            { "square": "E3", "color": "red", "label": "EMPRUNTS" },
+            { "square": "D2", "color": "blue" }
+          ],
+          "source": "Rapport FMI n° 26/331 • Tableau 1"
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 319,
+          "wipe": "left",
+          "whoosh": true,
+          "eyebrow": "DÉFINITION CLÉ",
+          "title": "SOLDE PRIMAIRE HORS HYDROCARBURES",
+          "cards": [
+            { "badge": "A", "title": "RECETTES − DÉPENSES", "subtitle": "Mesuré avant le paiement des intérêts", "accent": "gold", "delay": 24 },
+            { "badge": "B", "title": "SANS PÉTROLE NI GAZ", "subtitle": "Neutralise des revenus trop fluctuants", "accent": "red", "delay": 100 }
+          ],
+          "source": "Définition budgétaire • FMI"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 280,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep06/photos/offshore_rig.jpg",
+          "credit": "Berardo62 / Wikimedia (CC BY-SA 2.0)",
+          "location": "OFFSHORE • ILLUSTRATION HYDROCARBURES",
+          "mode": "punch-out",
+          "darken": 0.24
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 257,
+          "wipe": "right",
+          "whoosh": true,
+          "eyebrow": "TABLEAU DE BORD",
+          "title": "LES OBJECTIFS INDICATIFS",
+          "cards": [
+            { "badge": "01", "title": "RECETTES", "subtitle": "Minimum hors hydrocarbures", "accent": "gold", "delay": 18 },
+            { "badge": "02", "title": "DÉPENSES SOCIALES", "subtitle": "Plancher de protection", "accent": "gold", "delay": 78 },
+            { "badge": "03", "title": "ARRIÉRÉS & PRÊTS", "subtitle": "Alerte précoce en cas de dérapage", "accent": "red", "delay": 138 }
+          ],
+          "source": "Rapport FMI n° 26/331 • Tableau 1"
+        },
+        {
+          "type": "timeline",
+          "durationInFrames": 244,
+          "wipe": "left",
+          "whoosh": true,
+          "eyebrow": "REPÈRES STRUCTURELS",
+          "title": "DES RÉFORMES DATÉES, PAS JUSTE DES CHIFFRES",
+          "steps": [
+            { "date": "TRÉSOR", "title": "Compte unique du Trésor", "delay": 18, "accent": "gold" },
+            { "date": "ÉNERGIE", "title": "Mécanisme essence & diesel", "delay": 68, "accent": "red" },
+            { "date": "AUDIT", "title": "Publication de l'audit dette", "delay": 118, "accent": "gold" },
+            { "date": "FISCALITÉ", "title": "Stats & stratégie recettes", "delay": 168, "accent": "gold" }
+          ],
+          "source": "Rapport FMI n° 26/331 • Tableau 2"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 211,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep05/photos/dakar_port_quai.jpg",
+          "credit": "Pamgueye / Wikimedia (CC BY-SA 4.0)",
+          "location": "ORGANISMES PUBLICS • SÉNÉGAL",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "DISCIPLINE DE TRÉSORERIE",
+            "bigText": "COMPTE UNIQUE",
+            "subText": "FERMETURE PROGRESSIVE DES COMPTES HORS-CIRCUIT",
+            "accent": "gold",
+            "position": "right",
+            "delay": 24
+          }
+        },
+        {
+          "type": "document-highlight",
+          "durationInFrames": 304,
+          "wipe": "right",
+          "whoosh": true,
+          "backdropSrc": "assets/ep04/photos/imf_hq.jpg",
+          "docRef": "CLAUSES PERMANENTES",
+          "docHeader": "CRITÈRES CONTINUS (INTERDICTIONS)",
+          "docDate": "2026–2029",
+          "lines": [
+            { "text": "Aucune restriction sur les paiements internationaux courants.", "highlight": true, "highlightColor": "gold", "highlightDelay": 26 },
+            { "text": "Aucun système de taux de change multiples.", "highlight": true, "highlightColor": "red", "highlightDelay": 82 },
+            { "text": "Aucun frein aux importations (balance des paiements)." }
+          ],
+          "stampText": "PERMANENT",
+          "stampDelay": 145,
+          "stampColor": "red",
+          "source": "Rapport FMI n° 26/331"
+        }
+      ]
+    },
+    {
+      "id": "Ep06Ch5",
+      "number": "05",
+      "title": "L'IMPACT AU QUOTIDIEN",
+      "chessMode": false,
+      "audioFile": "assets/ep06/audio/ch5.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 4040,
+      "mood": "human",
+      "progressRange": [56, 80],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 123,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep04/photos/dakar_sandaga.jpg",
+          "credit": "Ji-Elle / Wikimedia (Public domain)",
+          "location": "MARCHÉ SANDAGA • DAKAR",
+          "mode": "punch-in",
+          "darken": 0.22
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 288,
+          "wipe": "up",
+          "whoosh": true,
+          "title": "SUBVENTIONS ÉNERGÉTIQUES",
+          "subtitle": "Enveloppe annuelle en milliards de francs CFA",
+          "maxValue": 900,
+          "unit": " Mds",
+          "decimals": 0,
+          "items": [
+            { "label": "2026 (estimation)", "value": 790, "color": "red" },
+            { "label": "2027 (prévision)", "value": 477, "color": "gold" }
+          ],
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "big-number",
+          "durationInFrames": 104,
+          "wipe": "right",
+          "whoosh": true,
+          "backdropSrc": "assets/ep06/photos/power_lines_sunset.jpg",
+          "eyebrow": "ÉCART 2026 → 2027",
+          "value": 313,
+          "prefix": "-",
+          "suffix": " Mds",
+          "decimals": 0,
+          "label": "SOIT PRÈS DE -40 %",
+          "subLabel": "Pétrole mondial + prix à la pompe",
+          "accent": "red",
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "document-highlight",
+          "durationInFrames": 305,
+          "wipe": "left",
+          "whoosh": true,
+          "backdropSrc": "assets/ep04/photos/autoroute_a1_dakar.jpg",
+          "docRef": "POLITIQUE DES CARBURANTS",
+          "docHeader": "CE QUI EXPLIQUE LA BAISSE",
+          "docDate": "2027",
+          "lines": [
+            { "text": "Baisse attendue des cours mondiaux du pétrole.", "highlight": true, "highlightColor": "gold", "highlightDelay": 26 },
+            { "text": "Hausse des prix intérieurs de l'essence et du diesel.", "highlight": true, "highlightColor": "red", "highlightDelay": 82 },
+            { "text": "Ajustement mensuel encadré par la CRSE." }
+          ],
+          "stampText": "FORMULE MENSUELLE",
+          "stampDelay": 145,
+          "stampColor": "gold",
+          "source": "Rapport FMI n° 26/331 • CRSE"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 242,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep04/photos/autoroute_a1_dakar.jpg",
+          "credit": "XDurang / Wikimedia (CC BY-SA 4.0)",
+          "location": "AUTOROUTE A1 • DAKAR",
+          "mode": "pan-fast-right",
+          "darken": 0.22
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 240,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep06/photos/taxis_senegal.jpg",
+          "credit": "Babacar Dioum / Wikimedia (CC BY-SA 4.0)",
+          "location": "EXEMPLE FICTIF • TRANSPORT",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "CHAUFFEUR DE TAXI",
+            "bigText": "MARGE RÉDUITE",
+            "subText": "BUDGET CARBURANT FIXE, TARIFS SOUS PRESSION",
+            "accent": "gold",
+            "position": "left",
+            "delay": 24
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 181,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep06/photos/car_rapide.jpg",
+          "credit": "Lisa Coulaud / Wikimedia (CC BY-SA 4.0)",
+          "location": "CAR RAPIDE • QUARTIER HLM, DAKAR",
+          "mode": "punch-out",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "EFFET EN CHAÎNE",
+            "bigText": "MARCHANDISES",
+            "subText": "LA HAUSSE SE TRANSMET AU TRANSPORT",
+            "accent": "red",
+            "position": "right",
+            "delay": 24
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 243,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep06/photos/senelec_rufisque.jpg",
+          "credit": "Ji-Elle / Wikimedia (Public domain)",
+          "location": "SENELEC • RUFISQUE",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "ÉLECTRICITÉ",
+            "bigText": "TARIF SOCIAL",
+            "subText": "MOINS DE PERTES • MEILLEUR RECOUVREMENT",
+            "accent": "gold",
+            "position": "left",
+            "delay": 24
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 116,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep06/photos/power_lines_sunset.jpg",
+          "credit": "Kkiefuik / Wikimedia (CC BY 4.0)",
+          "location": "RÉSEAU ÉLECTRIQUE • ILLUSTRATION",
+          "mode": "punch-in",
+          "darken": 0.22
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 194,
+          "wipe": "chess",
+          "whoosh": true,
+          "eyebrow": "2E EFFET • FISCALITÉ",
+          "title": "ÉLARGIR L'ASSIETTE FISCALE",
+          "cards": [
+            { "badge": "01", "title": "IMMOBILIER", "subtitle": "Foncier & grandes transactions", "accent": "gold", "delay": 14 },
+            { "badge": "02", "title": "NUMÉRIQUE", "subtitle": "Services en ligne", "accent": "gold", "delay": 52 },
+            { "badge": "03", "title": "VÉHICULES", "subtitle": "Taxe environnementale", "accent": "red", "delay": 90 },
+            { "badge": "04", "title": "EXONÉRATIONS", "subtitle": "Passées en revue", "accent": "red", "delay": 128 }
+          ],
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 250,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep04/photos/dakar_panorama.jpg",
+          "credit": "Initsogan / Wikimedia (CC BY-SA 3.0)",
+          "location": "DAKAR-PLATEAU • SÉNÉGAL",
+          "mode": "punch-out",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "EFFORT FISCAL",
+            "bigText": "PLUS DE TAXES",
+            "subText": "CERTAINS CONTRIBUABLES PAIERONT DAVANTAGE",
+            "accent": "red",
+            "position": "right",
+            "delay": 24
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 216,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep04/photos/dakar_rue.jpg",
+          "credit": "August Dominus / Wikimedia (CC0)",
+          "location": "CENTRE-VILLE • DAKAR",
+          "mode": "punch-in",
+          "darken": 0.24
+        },
+        {
+          "type": "big-number",
+          "durationInFrames": 203,
+          "wipe": "right",
+          "whoosh": true,
+          "riserBefore": true,
+          "backdropSrc": "assets/ep06/photos/assemblee_nationale.jpg",
+          "eyebrow": "3E EFFET • MASSE SALARIALE 2027",
+          "value": 3.6,
+          "prefix": "+",
+          "suffix": " %",
+          "decimals": 1,
+          "label": "HAUSSE NOMINALE CONTENUE",
+          "subLabel": "Pas de gel général, recrutements ciblés",
+          "accent": "gold",
+          "source": "Prévisions 2027 • FMI 26/331"
+        },
+        {
+          "type": "bars",
+          "durationInFrames": 279,
+          "wipe": "left",
+          "whoosh": true,
+          "title": "DÉPENSES SOCIALES 2027",
+          "subtitle": "Plancher indicatif comparé au budget de la Santé (Mds FCFA)",
+          "maxValue": 300,
+          "unit": " Mds",
+          "decimals": 1,
+          "items": [
+            { "label": "Plancher social (FMI)", "value": 250, "color": "gold" },
+            { "label": "Budget Santé 2027", "value": 246.7, "color": "blue" }
+          ],
+          "source": "FMI 26/331 • Assemblée nationale (nov. 2026)"
+        },
+        {
+          "type": "split",
+          "durationInFrames": 239,
+          "wipe": "up",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep06/photos/ucad_bibliotheque.jpg",
+            "location": "BOURSES SCOLAIRES & UCAD",
+            "credit": "Bess Sadler / Wikimedia (CC BY 2.0)"
+          },
+          "right": {
+            "src": "assets/ep06/photos/hopital_ihs.jpg",
+            "location": "CMU & BOURSES FAMILIALES",
+            "credit": "Vysotsky / Wikimedia (CC BY-SA 4.0)"
+          },
+          "centerEyebrow": "PLANCHER INDICATIF",
+          "centerTitle": "250 Mds FCFA"
+        },
+        {
+          "type": "document-highlight",
+          "durationInFrames": 361,
+          "wipe": "right",
+          "whoosh": true,
+          "backdropSrc": "assets/ep04/photos/marche_rufisque.jpg",
+          "docRef": "EXÉCUTION DES AIDES SOCIALES",
+          "docHeader": "CONSTAT D'ÉVALUATION DU FMI",
+          "docDate": "2026",
+          "lines": [
+            { "text": "Les bourses de sécurité familiale ciblent les plus vulnérables." },
+            { "text": "Seule une minorité des ménages éligibles avait reçu les paiements.", "highlight": true, "highlightColor": "red", "highlightDelay": 35 },
+            { "text": "Cause : mise à jour du registre social en cours.", "highlight": true, "highlightColor": "gold", "highlightDelay": 100 }
+          ],
+          "stampText": "EN RETARD",
+          "stampDelay": 165,
+          "stampColor": "red",
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 381,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep04/photos/marche_rufisque.jpg",
+          "credit": "Habobe2020 / Wikimedia (CC BY-SA 4.0)",
+          "location": "MARCHÉ DE RUFISQUE • DAKAR",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "LOIN DES TABLEAUX",
+            "bigText": "PRÉVOIR ≠ VERSER",
+            "subText": "L'ENJEU EST QUE L'AIDE ARRIVE AUX FAMILLES",
+            "accent": "gold",
+            "position": "center",
+            "delay": 28
+          }
+        }
+      ]
+    },
+    {
+      "id": "Ep06Ch6",
+      "number": "06",
+      "title": "LE DÉSACCORD POLITIQUE",
+      "chessMode": true,
+      "chessPiece": "queen",
+      "audioFile": "assets/ep06/audio/ch6.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 2550,
+      "mood": "tension",
+      "progressRange": [80, 94],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 210,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep06/photos/diomaye_faye.jpg",
+          "credit": "Dario Pignatelli / European Union (Attribution)",
+          "location": "BASSIROU DIOMAYE FAYE • PRÉSIDENCE",
+          "mode": "punch-in",
+          "objectPosition": "50% 12%",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "DÉFENSE DU PROGRAMME",
+            "bigText": "SÉNÉGAL 2050",
+            "subText": "UN CHOIX POUR RESTAURER LA CONFIANCE",
+            "accent": "gold",
+            "position": "right",
+            "delay": 24
+          }
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 250,
+          "wipe": "chess",
+          "whoosh": true,
+          "eyebrow": "LIGNE GOUVERNEMENTALE",
+          "title": "LES ARGUMENTS DE L'EXÉCUTIF",
+          "cards": [
+            { "badge": "01", "title": "CHEIKH DIBA", "subtitle": "Rejette l'idée d'austérité imposée", "accent": "gold", "delay": 18 },
+            { "badge": "02", "title": "PARTENAIRES", "subtitle": "Débloque d'autres financements", "accent": "gold", "delay": 78 },
+            { "badge": "03", "title": "PROTECTION", "subtitle": "Dépenses sociales sous plancher", "accent": "gold", "delay": 138 }
+          ],
+          "source": "Conférence Cheikh Diba (Leral • déc. 2026)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 237,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep06/photos/ousmane_sonko.jpg",
+          "credit": "Bossphotographe / Wikimedia (CC BY-SA 4.0)",
+          "location": "OUSMANE SONKO • ASSEMBLÉE NATIONALE",
+          "mode": "punch-in",
+          "objectPosition": "50% 25%",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "OPPOSITION À L'ACCORD",
+            "bigText": "CRITIQUE",
+            "subText": "PRÉSIDENT DE L'ASSEMBLÉE NATIONALE",
+            "accent": "red",
+            "position": "left",
+            "delay": 24
+          }
+        },
+        {
+          "type": "document-highlight",
+          "durationInFrames": 394,
+          "wipe": "up",
+          "whoosh": true,
+          "backdropSrc": "assets/ep06/photos/assemblee_nationale_2.jpg",
+          "docRef": "CONFÉRENCE DE PRESSE • 22 DÉC. 2026",
+          "docHeader": "BUDGET 2027 & DÉBAT PARLEMENTAIRE",
+          "docDate": "DÉC. 2026",
+          "lines": [
+            { "text": "Budget 2027 rejeté par l'Assemblée nationale." },
+            { "text": "Promulgation par décret contestée (décret n° 2026-2809).", "highlight": true, "highlightColor": "red", "highlightDelay": 35 },
+            { "text": "Taxes et suppression d'exonérations jugées trop lourdes.", "highlight": true, "highlightColor": "gold", "highlightDelay": 100 }
+          ],
+          "stampText": "CONTESTÉ",
+          "stampDelay": 175,
+          "stampColor": "red",
+          "source": "France 24 • Sunugal24 • Primature (déc. 2026)"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 172,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep06/photos/assemblee_nationale.jpg",
+          "credit": "Photowalk / Wikimedia (CC BY-SA 3.0)",
+          "location": "ASSEMBLÉE NATIONALE • DAKAR",
+          "mode": "punch-out",
+          "darken": 0.24
+        },
+        {
+          "type": "split",
+          "durationInFrames": 272,
+          "wipe": "chess",
+          "whoosh": true,
+          "left": {
+            "src": "assets/ep06/photos/diomaye_faye.jpg",
+            "location": "EXÉCUTIF • RENÉGOCIER LA DETTE",
+            "credit": "Dario Pignatelli / EU (Attribution)"
+          },
+          "right": {
+            "src": "assets/ep06/photos/ousmane_sonko.jpg",
+            "location": "SONKO • CONTRE CETTE VOIE",
+            "credit": "Bossphotographe / Wikimedia (CC BY-SA 4.0)"
+          },
+          "centerEyebrow": "POINT DE RUPTURE",
+          "centerTitle": "LA DETTE EXTÉRIEURE"
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 160,
+          "wipe": "right",
+          "whoosh": true,
+          "src": "assets/ep06/photos/billet_bceao.jpg",
+          "credit": "Zenman / Wikimedia (CC BY-SA 3.0)",
+          "location": "DETTE EN FRANCS CFA • UEMOA",
+          "mode": "punch-in",
+          "darken": 0.36,
+          "callout": {
+            "eyebrow": "PÉRIMÈTRE PRÉCIS",
+            "bigText": "HORS CHAMP",
+            "subText": "LA DETTE EN FCFA N'EST PAS CONCERNÉE",
+            "accent": "gold",
+            "position": "right",
+            "delay": 20
+          }
+        },
+        {
+          "type": "chess-board",
+          "durationInFrames": 240,
+          "wipe": "chess",
+          "whoosh": true,
+          "gridSize": 6,
+          "eyebrow": "PARTIE INTÉRIEURE",
+          "title": "QUI PARTAGE LE COÛT DU REDRESSEMENT ?",
+          "subtitle": "Au-delà des personnes : méthode et rôle du Parlement",
+          "notationBadge": "3. Dxe6",
+          "pieces": [
+            { "id": "exec", "piece": "king", "faction": "gold", "square": "B2", "label": "PALAIS" },
+            { "id": "parl", "piece": "queen", "faction": "red", "square": "E4", "label": "PARLEMENT" },
+            { "id": "imf", "piece": "rook", "faction": "blue", "square": "C5", "label": "FMI" }
+          ],
+          "moves": [
+            { "pieceId": "parl", "to": "D3", "startFrame": 60, "durationFrames": 24, "notation": "Dd3+" }
+          ],
+          "highlightedSquares": [
+            { "square": "B2", "color": "gold" },
+            { "square": "D3", "color": "red", "label": "BLOCAGE" }
+          ],
+          "source": "Analyse • Le Grand Échiquier Africain"
+        },
+        {
+          "type": "world-map",
+          "durationInFrames": 230,
+          "wipe": "up",
+          "whoosh": true,
+          "highlightGold": ["686"],
+          "highlightRed": ["840"],
+          "chessGrid": true,
+          "arcs": [
+            { "from": [-17.44, 14.69], "to": [-77.04, 38.9], "color": "red", "curve": -75 }
+          ],
+          "markers": [
+            { "coords": [-77.04, 38.9], "label": "VALIDÉ À WASHINGTON", "color": "red", "piece": "rook" },
+            { "coords": [-17.44, 14.69], "label": "APPLIQUÉ À DAKAR", "color": "gold", "piece": "king" }
+          ],
+          "callout": {
+            "eyebrow": "AVERTISSEMENT DU FMI",
+            "bigText": "RISQUE POLITIQUE",
+            "subText": "LES TENSIONS PEUVENT RETARDER LES RÉFORMES",
+            "accent": "red",
+            "position": "left",
+            "delay": 24
+          },
+          "source": "Rapport FMI n° 26/331"
+        },
+        {
+          "type": "cards",
+          "durationInFrames": 310,
+          "wipe": "left",
+          "whoosh": true,
+          "eyebrow": "DEUX RISQUES OPPOSÉS",
+          "title": "L'ÉQUATION BUDGÉTAIRE",
+          "cards": [
+            { "badge": "A", "title": "COUPER & TAXER", "subtitle": "Assainit les comptes, pèse sur les ménages", "accent": "gold", "delay": 24 },
+            { "badge": "B", "title": "TOUT MAINTENIR", "subtitle": "Sans financement durable, aggrave dette & retards", "accent": "red", "delay": 115 }
+          ],
+          "source": "Synthèse • Le Grand Échiquier Africain"
+        }
+      ]
+    },
+    {
+      "id": "Ep06Ch7",
+      "number": "07",
+      "title": "LE PROCHAIN COUP",
+      "chessMode": true,
+      "chessPiece": "king",
+      "audioFile": "assets/ep06/audio/ch7.wav",
+      "audioDelayFrames": 75,
+      "durationInFrames": 950,
+      "mood": "human",
+      "progressRange": [94, 100],
+      "scenes": [
+        {
+          "type": "photo",
+          "durationInFrames": 289,
+          "wipe": "left",
+          "whoosh": true,
+          "src": "assets/ep04/photos/dakar_panorama.jpg",
+          "credit": "Initsogan / Wikimedia (CC BY-SA 3.0)",
+          "location": "DAKAR • SÉNÉGAL",
+          "mode": "punch-in",
+          "darken": 0.34,
+          "callout": {
+            "eyebrow": "AU-DELÀ DES 2 MILLIARDS",
+            "bigText": "EXÉCUTION",
+            "subText": "RÉFORMES CRÉDIBLES • MÉNAGES PROTÉGÉS",
+            "accent": "gold",
+            "position": "center",
+            "delay": 28
+          }
+        },
+        {
+          "type": "photo",
+          "durationInFrames": 265,
+          "wipe": "up",
+          "whoosh": true,
+          "src": "assets/ep04/photos/dakar_palais.jpg",
+          "credit": "Bess Sadler / Wikimedia (CC BY 2.0)",
+          "location": "PALAIS PRÉSIDENTIEL • DAKAR",
+          "mode": "punch-out",
+          "darken": 0.28
+        },
+        {
+          "type": "globe-outro",
+          "durationInFrames": 321,
+          "wipe": "chess",
+          "whoosh": true,
+          "focusCountryId": "686",
+          "highlightGoldIds": ["686"],
+          "highlightRedIds": ["840"],
+          "startLon": -5,
+          "endLon": -18,
+          "lat": 12,
+          "outroAtFrame": 18,
+          "channelName": "LE GRAND ÉCHIQUIER AFRICAIN",
+          "slogan": "Derrière les événements, les véritables enjeux",
+          "cta": "ABONNEZ-VOUS • PROCHAIN COUP"
+        }
+      ]
+    }
+  ]
+}
